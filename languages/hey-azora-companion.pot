@@ -1,0 +1,108 @@
+# Copyright (C) 2026 Arramuse Lab
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hey Azora Companion 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/arramuse-lab/hey.azora/issues\n"
+"POT-Creation-Date: 2026-12-02 07:41+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: hey-azora-companion\n"
+
+#: hey-azora-companion.php:52
+msgid "Settings"
+msgstr ""
+
+#: includes/seo.php:115
+msgid "Azora Mouth Spray Peach Pop 10 mL dengan Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract. Fresh Breath, Anytime, Anywhere. Terdaftar BPOM & HALAL Indonesia."
+msgstr ""
+
+#: includes/seo.php:187
+msgid "Azora Mouth Spray Peach Pop 10 mL"
+msgstr ""
+
+#: includes/settings.php:105 includes/settings.php:106
+msgid "Hey Azora Companion"
+msgstr ""
+
+#: includes/settings.php:127
+msgid "Hey Azora Companion — Technical SEO & Performance"
+msgstr ""
+
+#. translators: %s: active SEO plugin name.
+#: includes/settings.php:135
+msgid "5-Plugin Auto-Yield Active: %s is detected, so Hey Azora Companion automatically yields meta tags, canonicals, Open Graph, and Schema.org JSON-LD to avoid duplicate output."
+msgstr ""
+
+#: includes/settings.php:151
+msgid "Technical SEO & Schema @graph"
+msgstr ""
+
+#: includes/settings.php:155
+msgid "Enable meta descriptions, non-singular canonicals, robots rules, Open Graph, Twitter Cards, and connected Schema.org @graph JSON-LD (auto-yields to Yoast, Rank Math, AIOSEO, SEOPress, and TSF)."
+msgstr ""
+
+#: includes/settings.php:160
+msgid "Front Page Product Schema"
+msgstr ""
+
+#: includes/settings.php:164
+msgid "Include Azora Mouth Spray (Peach Pop 10 mL, BPOM & HALAL) Product & HowTo nodes inside the Front Page Schema.org @graph."
+msgstr ""
+
+#: includes/settings.php:169
+msgid "Agentic Browsing (/llms.txt)"
+msgstr ""
+
+#: includes/settings.php:173
+msgid "Serve a dynamic Markdown /llms.txt index (yields automatically if a physical llms.txt file exists)."
+msgstr ""
+
+#: includes/settings.php:181
+msgid "WooCommerce MerchantReturnPolicy"
+msgstr ""
+
+#: includes/settings.php:185
+msgid "Enrich WooCommerce Product Offer JSON-LD with MerchantReturnPolicy."
+msgstr ""
+
+#: includes/settings.php:188
+msgid "Country (ISO-2):"
+msgstr ""
+
+#: includes/settings.php:190
+msgid "Return Window (days):"
+msgstr ""
+
+#: includes/settings.php:192
+msgid "Return Fees:"
+msgstr ""
+
+#: includes/settings.php:194
+msgid "Free Return"
+msgstr ""
+
+#: includes/settings.php:195
+msgid "Return Shipping Fees"
+msgstr ""
+
+#: includes/settings.php:196
+msgid "Restocking Fees"
+msgstr ""
+
+#: includes/settings.php:202
+msgid "Opt-In Performance Trimming"
+msgstr ""
+
+#: includes/settings.php:207
+msgid "Remove legacy WordPress emoji scripts and extra head links (generator, RSD, WLW, shortlink)."
+msgstr ""
+
+#: includes/settings.php:213
+msgid "Dequeue unused core block CSS on non-singular listing/front views."
+msgstr ""
+
+#: includes/settings.php:221
+msgid "Save Companion Settings"
+msgstr ""
