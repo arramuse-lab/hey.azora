@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest a new preset, product section, or SEO enhancement for Hey Azora
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Feature Description
+      description: Explain what you would like to add to Hey Azora or Hey Azora Companion.
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Target Component
+      options:
+        - WordPress Theme (main)
+        - SEO Companion Plugin (companion-plugin)
+        - GitHub Pages Live Preview (gh-pages)

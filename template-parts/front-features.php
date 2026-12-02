@@ -1,13 +1,14 @@
 <?php
 /**
- * Front Page Section 2 & 3: Why Azora? Pillars & 4 Hero Botanical Ingredients.
+ * Front Page Section 2, 3 & 4: About Azora, Why Azora? Pillars & 4 Hero Botanical Ingredients.
  *
  * @package Azora
  */
 
 defined( 'ABSPATH' ) || exit;
 
-$hey_azora_svg = hey_azora_allowed_svg_tags();
+$hey_azora_opts = hey_azora_get_options();
+$hey_azora_svg  = hey_azora_allowed_svg_tags();
 
 $hey_azora_pillars = array(
 	array(
@@ -63,6 +64,52 @@ $hey_azora_ingredients = array(
 	),
 );
 ?>
+<section id="about" class="hey-azora-section" aria-labelledby="hey-azora-about-heading">
+	<div class="hey-azora-container">
+		<div class="hey-azora-about-shell hey-azora-glass">
+			<div class="hey-azora-about-copy">
+				<span class="hey-azora-eyebrow"><?php esc_html_e( 'About Azora', 'hey-azora' ); ?></span>
+				<h2 id="hey-azora-about-heading" class="hey-azora-section-title">
+					<?php esc_html_e( 'Fresh Breath On The Go — Praktis, Segar, dan Tersertifikasi Resmi', 'hey-azora' ); ?>
+				</h2>
+				<p class="hey-azora-about-text">
+					<?php echo esc_html( $hey_azora_opts['hero_intro'] ); ?>
+				</p>
+				<p class="hey-azora-about-text">
+					<?php
+					printf(
+						/* translators: 1: product variant, 2: product volume, 3: occasions. */
+						esc_html__( 'Hadir dalam varian %1$s berukuran %2$s, Azora Mouth Spray memadukan Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract—cocok untuk %3$s.', 'hey-azora' ),
+						esc_html( $hey_azora_opts['product_variant'] ),
+						esc_html( $hey_azora_opts['product_volume'] ),
+						esc_html( strtolower( (string) $hey_azora_opts['product_occasions'] ) )
+					);
+					?>
+				</p>
+			</div>
+
+			<div class="hey-azora-about-stats">
+				<div class="hey-azora-about-stat">
+					<span class="hey-azora-about-stat-val"><?php echo esc_html( $hey_azora_opts['product_volume'] ); ?></span>
+					<span class="hey-azora-about-stat-label"><?php esc_html_e( 'Pocket-Size Bottle', 'hey-azora' ); ?></span>
+				</div>
+				<div class="hey-azora-about-stat">
+					<span class="hey-azora-about-stat-val"><?php echo esc_html( $hey_azora_opts['product_variant'] ); ?></span>
+					<span class="hey-azora-about-stat-label"><?php esc_html_e( 'Signature Fruity Flavor', 'hey-azora' ); ?></span>
+				</div>
+				<div class="hey-azora-about-stat">
+					<span class="hey-azora-about-stat-val"><?php esc_html_e( 'BPOM', 'hey-azora' ); ?></span>
+					<span class="hey-azora-about-stat-label"><?php echo esc_html( $hey_azora_opts['product_bpom'] ); ?></span>
+				</div>
+				<div class="hey-azora-about-stat">
+					<span class="hey-azora-about-stat-val"><?php esc_html_e( 'HALAL', 'hey-azora' ); ?></span>
+					<span class="hey-azora-about-stat-label"><?php echo esc_html( $hey_azora_opts['product_halal'] ); ?></span>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
 <section id="why-azora" class="hey-azora-section" aria-labelledby="hey-azora-why-heading">
 	<div class="hey-azora-container">
 		<div class="hey-azora-section-head hey-azora-section-head-center">

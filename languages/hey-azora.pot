@@ -2,9 +2,9 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Hey Azora 1.0.1\n"
+"Project-Id-Version: Hey Azora 1.0.2\n"
 "Report-Msgid-Bugs-To: https://github.com/arramuse-lab/hey.azora/issues\n"
-"POT-Creation-Date: 2026-12-02 07:25+0000\n"
+"POT-Creation-Date: 2026-12-02 07:41+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -208,27 +208,27 @@ msgstr ""
 msgid "Next Story"
 msgstr ""
 
-#: inc/admin-notice.php:72
-msgid "Welcome to Azora — Fresh Breath On The Go!"
+#: inc/admin-notice.php:140
+msgid "Welcome to Hey Azora — Fresh Breath On The Go!"
 msgstr ""
 
-#: inc/admin-notice.php:73
-msgid "Upload your official Azora brand logo via Site Identity and customize presets, product visuals, and marketplace links in Azora Settings."
+#: inc/admin-notice.php:141
+msgid "Customize Liquid Glass presets, hero slideshow, and official store links in Azora Settings. For Schema.org JSON-LD and meta descriptions, activate Hey Azora Companion or your preferred WordPress.org SEO plugin."
 msgstr ""
 
-#: inc/admin-notice.php:77
-msgid "Upload Brand Logo"
-msgstr ""
-
-#: inc/admin-notice.php:80
+#: inc/admin-notice.php:145
 msgid "Open Azora Settings"
 msgstr ""
 
-#: inc/admin-notice.php:84
-msgid "Browse WooCommerce on WordPress.org"
+#: inc/admin-notice.php:155
+msgid "Activate Hey Azora Companion"
 msgstr ""
 
-#: inc/admin-notice.php:88
+#: inc/admin-notice.php:159
+msgid "Browse SEO Plugins on WordPress.org"
+msgstr ""
+
+#: inc/admin-notice.php:163
 msgid "Dismiss notice"
 msgstr ""
 
@@ -421,7 +421,7 @@ msgstr ""
 msgid "Cara Pakai"
 msgstr ""
 
-#: inc/settings.php:161 template-parts/front-features.php:21
+#: inc/settings.php:161 template-parts/front-features.php:22
 msgid "Peach Pop"
 msgstr ""
 
@@ -790,42 +790,46 @@ msgid "Social Links"
 msgstr ""
 
 #: inc/setup.php:381
-msgid "Why Azora"
+msgid "About"
 msgstr ""
 
 #: inc/setup.php:382
-msgid "Ingredients"
+msgid "Why Azora"
 msgstr ""
 
 #: inc/setup.php:383
+msgid "Ingredients"
+msgstr ""
+
+#: inc/setup.php:384
 msgid "How to Use"
 msgstr ""
 
-#: inc/setup.php:384 template-parts/front-store.php:20
+#: inc/setup.php:385 template-parts/front-store.php:20
 msgid "Produk"
 msgstr ""
 
-#: inc/setup.php:471
+#: inc/setup.php:472
 msgid "Shopee Official"
 msgstr ""
 
-#: inc/setup.php:472
+#: inc/setup.php:473
 msgid "TikTok Shop"
 msgstr ""
 
-#: inc/setup.php:473
+#: inc/setup.php:474
 msgid "Tokopedia Official"
 msgstr ""
 
-#: inc/setup.php:474
+#: inc/setup.php:475
 msgid "Order via WhatsApp"
 msgstr ""
 
-#: inc/setup.php:475
+#: inc/setup.php:476
 msgid "Official Web Store"
 msgstr ""
 
-#: inc/setup.php:492
+#: inc/setup.php:493
 msgid "Visit Official Store"
 msgstr ""
 
@@ -833,119 +837,148 @@ msgstr ""
 msgid "Breadcrumb"
 msgstr ""
 
-#: template-parts/front-features.php:15
+#: template-parts/front-features.php:16
 msgid "10 mL Mini"
 msgstr ""
 
-#: template-parts/front-features.php:16
+#: template-parts/front-features.php:17
 msgid "Pocket Size 10 mL"
 msgstr ""
 
-#: template-parts/front-features.php:17
+#: template-parts/front-features.php:18
 msgid "Mini, ringan & travel-friendly. Praktis masuk saku tanpa bikin berat atau makan tempat."
 msgstr ""
 
-#: template-parts/front-features.php:22
+#: template-parts/front-features.php:23
 msgid "Fresh Fruity Flavors"
 msgstr ""
 
-#: template-parts/front-features.php:23
+#: template-parts/front-features.php:24
 msgid "Sensasi buah peach segar yang ringan dan bikin momen refresh terasa jauh lebih fun."
 msgstr ""
 
-#: template-parts/front-features.php:27
+#: template-parts/front-features.php:28
 msgid "Active Blend"
 msgstr ""
 
-#: template-parts/front-features.php:28
+#: template-parts/front-features.php:29
 msgid "4 Key Natural Extracts"
 msgstr ""
 
-#: template-parts/front-features.php:29
+#: template-parts/front-features.php:30
 msgid "With Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract untuk kesegaran napas optimal."
 msgstr ""
 
-#: template-parts/front-features.php:33
+#: template-parts/front-features.php:34
 msgid "Anytime"
 msgstr ""
 
-#: template-parts/front-features.php:34 template-parts/front-hero.php:48
+#: template-parts/front-features.php:35 template-parts/front-hero.php:48
 msgid "On-The-Go Essential"
 msgstr ""
 
-#: template-parts/front-features.php:35
+#: template-parts/front-features.php:36
 msgid "Masuk pouch, pocket, atau tas kecil kamu. One little spray, instant fresh moment kapan saja."
 msgstr ""
 
-#: template-parts/front-features.php:42
+#: template-parts/front-features.php:43
 msgid "Xylitol"
 msgstr ""
 
-#: template-parts/front-features.php:43
+#: template-parts/front-features.php:44
 msgid "Fresh Sweet Balance"
 msgstr ""
 
-#: template-parts/front-features.php:44
+#: template-parts/front-features.php:45
 msgid "Memberi rasa manis segar yang ringan dan membantu menjaga kebersihan serta kenyamanan mulut."
 msgstr ""
 
-#: template-parts/front-features.php:48
+#: template-parts/front-features.php:49
 msgid "Peppermint"
 msgstr ""
 
-#: template-parts/front-features.php:49
+#: template-parts/front-features.php:50
 msgid "Instant Cooling Burst"
 msgstr ""
 
-#: template-parts/front-features.php:50
+#: template-parts/front-features.php:51
 msgid "Menghadirkan sensasi dingin instan yang langsung menyegarkan napas setelah makan atau ngopi."
 msgstr ""
 
-#: template-parts/front-features.php:54
+#: template-parts/front-features.php:55
 msgid "Propolis"
 msgstr ""
 
-#: template-parts/front-features.php:55
+#: template-parts/front-features.php:56
 msgid "Natural Soothing Care"
 msgstr ""
 
-#: template-parts/front-features.php:56
+#: template-parts/front-features.php:57
 msgid "Ekstrak alami pelindung yang merawat rongga mulut tetap nyaman untuk pemakaian harian."
 msgstr ""
 
-#: template-parts/front-features.php:60
+#: template-parts/front-features.php:61
 msgid "Piper Betle Leaf Extract"
 msgstr ""
 
-#: template-parts/front-features.php:61
+#: template-parts/front-features.php:62
 msgid "Botanical Odor Control"
 msgstr ""
 
-#: template-parts/front-features.php:62
+#: template-parts/front-features.php:63
 msgid "Ekstrak daun sirih pilihan yang membantu menjaga napas terasa segar dan percaya diri lebih lama."
 msgstr ""
 
-#: template-parts/front-features.php:69
+#: template-parts/front-features.php:71
+msgid "About Azora"
+msgstr ""
+
+#: template-parts/front-features.php:73
+msgid "Fresh Breath On The Go — Praktis, Segar, dan Tersertifikasi Resmi"
+msgstr ""
+
+#. translators: 1: product variant, 2: product volume, 3: occasions.
+#: template-parts/front-features.php:82
+msgid "Hadir dalam varian %1$s berukuran %2$s, Azora Mouth Spray memadukan Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract—cocok untuk %3$s."
+msgstr ""
+
+#: template-parts/front-features.php:94
+msgid "Pocket-Size Bottle"
+msgstr ""
+
+#: template-parts/front-features.php:98
+msgid "Signature Fruity Flavor"
+msgstr ""
+
+#: template-parts/front-features.php:101 template-parts/front-store.php:187 template-parts/front-store.php:257
+msgid "BPOM"
+msgstr ""
+
+#: template-parts/front-features.php:105 template-parts/front-store.php:191 template-parts/front-store.php:295
+msgid "HALAL"
+msgstr ""
+
+#: template-parts/front-features.php:116
 msgid "Why Azora?"
 msgstr ""
 
-#: template-parts/front-features.php:71
+#: template-parts/front-features.php:118
 msgid "One Little Spray. Instant Fresh Moment."
 msgstr ""
 
-#: template-parts/front-features.php:74
+#: template-parts/front-features.php:121
 msgid "Dirancang khusus buat gaya hidup aktif—ringkas, wangi fruity yang fun, dan nyaman dipakai di setiap kesempatan."
 msgstr ""
 
-#: template-parts/front-features.php:99
+#: template-parts/front-features.php:146
 msgid "Hero Formula"
 msgstr ""
 
-#: template-parts/front-features.php:101
+#: template-parts/front-features.php:148
 msgid "With Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract"
 msgstr ""
 
-#: template-parts/front-features.php:104
+#: template-parts/front-features.php:151
 msgid "Perpaduan empat bahan aktif pilihan dalam satu botol mini 10 mL untuk kesegaran instan tanpa rasa menyengat."
 msgstr ""
 
@@ -1249,14 +1282,6 @@ msgstr ""
 
 #: template-parts/front-store.php:184
 msgid "Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract"
-msgstr ""
-
-#: template-parts/front-store.php:187 template-parts/front-store.php:257
-msgid "BPOM"
-msgstr ""
-
-#: template-parts/front-store.php:191 template-parts/front-store.php:295
-msgid "HALAL"
 msgstr ""
 
 #: template-parts/front-store.php:211

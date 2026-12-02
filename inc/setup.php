@@ -378,6 +378,7 @@ function hey_azora_fallback_nav() {
 	<ul id="hey-azora-primary-menu" class="hey-azora-nav-list">
 		<li><a href="<?php echo esc_url( $home_url ); ?>"><?php esc_html_e( 'Home', 'hey-azora' ); ?></a></li>
 		<?php if ( $show_product && is_front_page() ) : ?>
+			<li><a href="#about"><?php esc_html_e( 'About', 'hey-azora' ); ?></a></li>
 			<li><a href="#why-azora"><?php esc_html_e( 'Why Azora', 'hey-azora' ); ?></a></li>
 			<li><a href="#ingredients"><?php esc_html_e( 'Ingredients', 'hey-azora' ); ?></a></li>
 			<li><a href="#how-to-use"><?php esc_html_e( 'How to Use', 'hey-azora' ); ?></a></li>

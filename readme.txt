@@ -3,7 +3,7 @@ Contributors: arramuselab
 Requires at least: 6.4
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,10 +14,10 @@ A fast, luminous Liquid Glass & Peach Glass product showcase and editorial class
 Hey Azora is a lightweight, standards-compliant classic WordPress theme designed for Azora Mouth Spray (Peach Pop, 10 mL) and modern beauty, oral care, and lifestyle brands.
 
 Key highlights:
-* **Front-Page Hero Slideshow & Product Showcase**: Accessible 3-slide hero carousel with autoplay/pause, keyboard and swipe controls, paired with "Why Azora?" pillars, 4 hero botanical ingredients (Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract), 4-step "How to Use" guide, interactive 3-photo Product Gallery with Single & Bundling 2 PCS Peach Pop switcher, BPOM & HALAL certification badges, official Badan POM & Halal Indonesia footer emblems, unboxing care checklist, and latest journal stories.
+* **Front-Page Hero Slideshow, About & Product Showcase**: Accessible 3-slide hero carousel with autoplay/pause, keyboard and swipe controls, dedicated About Azora brand overview, "Why Azora?" pillars, 4 hero botanical ingredients (Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract), 4-step "How to Use" guide, interactive 3-photo Product Gallery with Single & Bundling 2 PCS Peach Pop switcher, BPOM & HALAL certification badges, official Badan POM & Halal Indonesia footer emblems, unboxing care checklist, and latest journal stories.
 * **5 One-Click Visual Presets Including Liquid Glass**: Switch effortlessly between **Liquid Glass** (crystalline frosted glass with specular sheen), **Peach Glass** (signature warm peach frosted glass), **Cream Editorial**, **Mint Fresh**, and **Velvet Night** dark glass via Appearance -> Azora Settings, with live controls for sidebar layout, borderless glass mode, ambient glow, corner radius, surface opacity, backdrop blur, and 7 WCAG AA color pickers.
 * **Bundled Official Azora HD Logo + Custom Logo Override**: Displays the bundled transparent Azora Official Store HD logo out of the box (automatically adapting between deep espresso ink on light presets and luminous ivory ink on dark presets), while remaining 100% replaceable via native WordPress Custom Logo (`Appearance -> Customize -> Site Identity`).
-* **Core Web Vitals & Accessibility First**: Self-hosted SIL OFL 1.1 variable WOFF2 fonts (`Plus Jakarta Sans` & `Cormorant Garamond`), zero external CDN calls, zero front-end jQuery, LCP image preloading, explicit aspect ratios for zero CLS, keyboard-trapped mobile navigation, `:focus-within` depth-3 dropdowns, and WCAG AA contrast defaults.
+* **Core Web Vitals, SEO-Ready Separation & Accessibility First**: Self-hosted SIL OFL 1.1 variable WOFF2 fonts (`Plus Jakarta Sans` & `Cormorant Garamond`), zero external CDN calls, zero front-end jQuery, LCP image preloading, explicit aspect ratios for zero CLS, clean semantic HTML5 heading hierarchy, and optional standalone Hey Azora Companion plugin compatibility for Schema.org `@graph` JSON-LD and `/llms.txt`.
 * **Full Classic Theme & WooCommerce Support**: Supports Block Editor styles and custom block patterns, Custom Header, Custom Background, Social Links Menu, threaded comments, sticky posts, and WooCommerce storefronts.
 
 == Installation ==
@@ -44,6 +44,10 @@ No. All fonts, logos, product visuals, and SVG icons are bundled locally inside 
 Hey Azora does not collect, store, or transmit any personal user data, analytics, or telemetry. All typography (`Plus Jakarta Sans` and `Cormorant Garamond` variable WOFF2 fonts), brand visuals, and UI icons are bundled locally inside the theme, making zero requests to external CDNs or third-party servers.
 
 == Changelog ==
+
+= 1.0.2 =
+* Added dedicated About Azora (`#about`) brand & certification overview section and navigation link.
+* Upgraded Section 6-compliant onboarding notice bridge with automatic detection for Hey Azora Companion and the 5 major WordPress.org SEO plugins (Yoast SEO, Rank Math, AIOSEO, SEOPress, The SEO Framework).
 
 = 1.0.1 =
 * Added bundled official HD transparent Azora Official Store logo (`azora-logo-dark.png` & `azora-logo-light.png`) with automatic light/dark preset ink adaptation in Header and Footer.

@@ -1,0 +1,28 @@
+name: Bug Report
+description: Report a visual, WordPress, or Theme Check issue in Hey Azora
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Theme / Plugin Version
+      placeholder: "e.g., Hey Azora 1.0.2 / WordPress 6.8"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and steps to reproduce.
+    validations:
+      required: true
+  - type: dropdown
+    id: preset
+    attributes:
+      label: Active Preset
+      options:
+        - Liquid Glass
+        - Peach Glass
+        - Cream Editorial
+        - Mint Fresh
+        - Velvet Night
