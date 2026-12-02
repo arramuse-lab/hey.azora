@@ -2,28 +2,31 @@
 
 A fast, WordPress.org-compliant classic WordPress theme crafted for **Azora Mouth Spray — Varian Peach Pop (10 mL)**.
 
+- **Live Online Preview (GitHub Pages):** [https://arramuse-lab.github.io/hey.azora/](https://arramuse-lab.github.io/hey.azora/)
+- **Direct Theme ZIP Download (`v1.0.1`):** [hey-azora.zip](https://github.com/arramuse-lab/hey.azora/raw/downloads/hey-azora.zip)
+
 ![Hey Azora WordPress Theme Preview](screenshot.png)
 
 ## Highlights
 
-- **Signature Peach Glass Product Showcase**: Ready-to-launch front page featuring the Azora Mouth Spray hero stage, **BPOM (`NA18261400145`)** & **HALAL (`MUI-LPPOM00150008750926`)** certification badges, *"Why Azora?"* pillars, 4 hero botanical extracts (**Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract**), 4-step *"How to Use"* guide, **Single Pack 10 mL** & **Bundling 2 PCS Peach Pop** showcase cards, Official Store unboxing care checklist, signature Vibe Quote banner, and Fresh Vibes Journal posts.
-- **4 One-Click Design Presets (`Appearance → Azora Settings`)**:
-  - **Peach Glass** *(Default)* — Warm frosted peach glass with radial ambient glow.
+- **Crystalline Liquid Glass & 5 One-Click Presets (`Appearance → Azora Settings`)**:
+  - **Liquid Glass** *(Default)* — Translucent crystalline frosted glass with specular highlights and luminous pearlescent peach ambient glow.
+  - **Peach Glass** — Warm frosted peach glass inspired by Azora Peach Pop.
   - **Cream Editorial** — Crisp porcelain-ivory beauty lookbook.
   - **Mint Fresh** — Botanical peppermint & betel-leaf frosted glass.
   - **Velvet Night** — Dark obsidian-berry smoked glass with luminous peach accents.
-- **Easy Custom Logo Upload**: Upload your official Azora logo anytime via **Appearance → Customize → Site Identity → Logo**. Until uploaded, the header renders an editorial `AZORA | OFFICIAL STORE` typographic wordmark automatically.
-- **Core Web Vitals & Accessibility**: Locally bundled SIL OFL 1.1 variable WOFF2 fonts (`Plus Jakarta Sans` & `Cormorant Garamond`), zero external CDNs, zero front-end jQuery, LCP image preloading, explicit image aspect ratios (`0.000 CLS`), WCAG AA contrast defaults, `:focus-within` depth-3 navigation dropdowns, and keyboard focus-trapped mobile drawer.
-- **100% WordPress.org Theme Check Verified**: Passes all 9,573 official `WordPress/theme-check` tests with `0` REQUIRED, `0` WARNING, and `0` RECOMMENDED notices.
-- **WooCommerce Ready**: Declares native WooCommerce support (zoom, lightbox, slider) alongside configurable Shopee, TikTok Shop, Tokopedia, and WhatsApp official store order links.
+- **Accessible 3-Slide Front-Page Hero Slideshow**: Zero-dependency vanilla JS carousel with Prev/Next arrows, dot pagination, Play/Pause toggle, keyboard arrows, touch swipe support, and autoplay toggle in Theme Settings.
+- **Bundled Official Azora HD Logo + Custom Logo Override**: Displays the transparent `AZORA | OFFICIAL STORE` HD logo out of the box (auto-adapting ink for light and dark presets) while remaining 100% overridable via **Appearance → Customize → Site Identity → Logo**.
+- **Interactive Product Gallery & Official Store Care**: 3-photo product gallery (`Produk`, `Cara Pakai`, `Garansi`), Single Pack (10 mL) vs. Bundling 2 PCS Peach Pop pack switcher, *"Why Azora?"* pillars, 4 Hero Active Extracts (**Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract**), 4-step *"How to Use"* guide, **BPOM (`NA18261400145`)** & **HALAL (`MUI-LPPOM00150008750926`)** badges, official **Badan POM & Halal Indonesia** footer emblems, and Fresh Vibes Journal posts.
+- **100% WordPress.org Theme Check Verified**: Passes all **9,606** official `WordPress/theme-check` tests with `0` REQUIRED, `0` WARNING, and `0` RECOMMENDED notices.
+- **Core Web Vitals & WooCommerce Ready**: Locally bundled SIL OFL 1.1 variable WOFF2 fonts (`Plus Jakarta Sans` & `Cormorant Garamond`), zero external CDNs, zero front-end jQuery, LCP image preloading, `0.000 CLS` geometry, WCAG AA contrast, and native WooCommerce support.
 
 ## Installation
 
-1. Download `hey-azora.zip` from the latest GitHub Release.
+1. Download [hey-azora.zip](https://github.com/arramuse-lab/hey.azora/raw/downloads/hey-azora.zip).
 2. In your WordPress Dashboard, go to **Appearance → Themes → Add New → Upload Theme**.
 3. Upload `hey-azora.zip`, click **Install Now**, and **Activate**.
-4. Upload your logo at **Appearance → Customize → Site Identity → Logo**.
-5. Customize presets, product copy, visuals, and official store links at **Appearance → Azora Settings**.
+4. Open **Appearance → Azora Settings** to switch presets (including **Liquid Glass**), configure slideshow autoplay, product prices, photos, and Shopee / TikTok Shop / Tokopedia / WhatsApp links.
 
 ## License
 

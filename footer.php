@@ -2,7 +2,7 @@
 /**
  * Theme Footer Template.
  *
- * Includes Azora brand identity, Badan POM & Halal Indonesia official emblems,
+ * Includes official Azora HD logo, Badan POM & Halal Indonesia official emblems,
  * BPOM/HALAL registration chips, Footer Menu, and native Social Links Menu.
  *
  * @package Azora
@@ -13,20 +13,27 @@ defined( 'ABSPATH' ) || exit;
 $hey_azora_opts          = hey_azora_get_options();
 $hey_azora_svg           = hey_azora_allowed_svg_tags();
 $hey_azora_site_name     = get_bloginfo( 'name' );
-$hey_azora_brand_label   = '' !== trim( (string) $hey_azora_site_name ) ? $hey_azora_site_name : 'AZORA';
+$hey_azora_brand_label   = '' !== trim( (string) $hey_azora_site_name ) ? $hey_azora_site_name : 'AZORA Official Store';
 $hey_azora_cert_logo_id  = isset( $hey_azora_opts['footer_cert_logo_id'] ) ? absint( $hey_azora_opts['footer_cert_logo_id'] ) : 0;
 $hey_azora_cert_logo_url = hey_azora_get_product_visual_url( $hey_azora_cert_logo_id, 'badan-pom-halal-emblems.png' );
+$hey_azora_is_dark       = hey_azora_is_dark_scheme( $hey_azora_opts );
+$hey_azora_logo_file     = $hey_azora_is_dark ? 'azora-logo-light.png' : 'azora-logo-dark.png';
+$hey_azora_logo_url      = get_template_directory_uri() . '/assets/images/' . $hey_azora_logo_file;
 ?>
 	<footer class="hey-azora-footer" role="contentinfo">
 		<div class="hey-azora-container">
 			<div class="hey-azora-footer-card hey-azora-glass">
 				<div class="hey-azora-footer-brand">
-					<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="hey-azora-wordmark-link" rel="home">
-						<span class="hey-azora-wordmark"><?php echo esc_html( $hey_azora_brand_label ); ?></span>
-						<?php if ( '' !== trim( (string) $hey_azora_opts['brand_subtitle'] ) ) : ?>
-							<span class="hey-azora-wordmark-divider" aria-hidden="true"></span>
-							<span class="hey-azora-wordmark-sub"><?php echo esc_html( $hey_azora_opts['brand_subtitle'] ); ?></span>
-						<?php endif; ?>
+					<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="hey-azora-brand-logo-link" rel="home">
+						<img
+							src="<?php echo esc_url( $hey_azora_logo_url ); ?>"
+							alt="<?php echo esc_attr( $hey_azora_brand_label ); ?>"
+							width="240"
+							height="35"
+							class="hey-azora-brand-logo-img hey-azora-footer-logo-img"
+							loading="lazy"
+							decoding="async"
+						/>
 					</a>
 					<?php if ( '' !== trim( (string) $hey_azora_opts['footer_tagline'] ) ) : ?>
 						<p class="hey-azora-footer-tagline"><?php echo esc_html( $hey_azora_opts['footer_tagline'] ); ?></p>

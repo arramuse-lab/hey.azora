@@ -17,6 +17,26 @@ defined( 'ABSPATH' ) || exit;
  */
 function hey_azora_get_presets() {
 	return array(
+		'liquid-glass'    => array(
+			'label'           => __( 'Liquid Glass', 'hey-azora' ),
+			'description'     => __( 'Crystalline translucent peach glass with specular highlights and luminous ambient glow.', 'hey-azora' ),
+			'is_dark'         => false,
+			'borderless'      => 0,
+			'ambient_glow'    => 1,
+			'box_radius'      => 22,
+			'surface_opacity' => 44,
+			'glass_blur'      => 24,
+			'bg_color'        => '#ffefe6',
+			'surface_color'   => '#ffffff',
+			'accent_color'    => '#bd4014',
+			'accent_hover'    => '#9d320d',
+			'heading_color'   => '#2f1210',
+			'body_color'      => '#4b231f',
+			'muted_color'     => '#6f423b',
+			'glow_a'          => 'rgba(255, 154, 108, 0.50)',
+			'glow_b'          => 'rgba(248, 168, 190, 0.42)',
+			'glow_c'          => 'rgba(182, 228, 255, 0.34)',
+		),
 		'peach-glass'     => array(
 			'label'           => __( 'Peach Glass', 'hey-azora' ),
 			'description'     => __( 'Signature warm peach frosted glass inspired by Azora Peach Pop.', 'hey-azora' ),
@@ -107,10 +127,10 @@ function hey_azora_get_presets() {
  */
 function hey_azora_default_options() {
 	$presets = hey_azora_get_presets();
-	$base    = $presets['peach-glass'];
+	$base    = $presets['liquid-glass'];
 
 	return array(
-		'preset'               => 'peach-glass',
+		'preset'               => 'liquid-glass',
 		'sidebar_position'     => 'right',
 		'borderless'           => $base['borderless'],
 		'ambient_glow'         => $base['ambient_glow'],
@@ -128,6 +148,7 @@ function hey_azora_default_options() {
 		'header_cta_label'     => __( 'Shop Peach Pop', 'hey-azora' ),
 		'header_cta_url'       => '#order',
 		'show_front_showcase'  => 1,
+		'slideshow_autoplay'   => 1,
 		'show_front_journal'   => 1,
 		'journal_heading'      => __( 'Fresh Vibes Journal', 'hey-azora' ),
 		'hero_eyebrow'         => __( 'Official Store • Varian Peach Pop • 10 mL', 'hey-azora' ),
@@ -231,7 +252,7 @@ function hey_azora_sanitize_options( $input ) {
 	$sidebar                   = isset( $input['sidebar_position'] ) ? sanitize_key( $input['sidebar_position'] ) : $defaults['sidebar_position'];
 	$clean['sidebar_position'] = in_array( $sidebar, array( 'right', 'left', 'none' ), true ) ? $sidebar : $defaults['sidebar_position'];
 
-	$checkboxes = array( 'borderless', 'ambient_glow', 'show_front_showcase', 'show_front_journal' );
+	$checkboxes = array( 'borderless', 'ambient_glow', 'show_front_showcase', 'slideshow_autoplay', 'show_front_journal' );
 	foreach ( $checkboxes as $checkbox_key ) {
 		$clean[ $checkbox_key ] = ! empty( $input[ $checkbox_key ] ) ? 1 : 0;
 	}
@@ -536,31 +557,27 @@ function hey_azora_render_settings_page() {
 					<?php esc_html_e( 'Customize Azora Peach Glass presets, product details, BPOM/HALAL badges, media visuals, and store checkout links.', 'hey-azora' ); ?>
 				</p>
 			</div>
-			<div class="hey-azora-admin-logo-status <?php echo $has_logo ? 'is-ready' : 'is-pending'; ?>">
+			<div class="hey-azora-admin-logo-status is-ready">
 				<span class="hey-azora-admin-logo-badge">
 					<?php
 					if ( $has_logo ) {
-						esc_html_e( 'Official Logo Uploaded', 'hey-azora' );
+						esc_html_e( 'Custom Site Logo Active', 'hey-azora' );
 					} else {
-						esc_html_e( 'Logo Ready to Upload', 'hey-azora' );
+						esc_html_e( 'Official Azora HD Logo Active', 'hey-azora' );
 					}
 					?>
 				</span>
 				<p>
 					<?php
 					if ( $has_logo ) {
-						esc_html_e( 'Your custom brand logo is active in the site header.', 'hey-azora' );
+						esc_html_e( 'Your custom uploaded logo is active in the site header.', 'hey-azora' );
 					} else {
-						esc_html_e( 'Showing the editorial AZORA wordmark until you upload your logo in Site Identity.', 'hey-azora' );
+						esc_html_e( 'The bundled transparent Azora Official Store HD logo is active and auto-adapts for light & dark presets.', 'hey-azora' );
 					}
 					?>
 				</p>
 				<a class="button button-secondary" href="<?php echo esc_url( $logo_custom_link ); ?>">
-					<?php
-					echo $has_logo
-						? esc_html__( 'Change Logo in Customizer', 'hey-azora' )
-						: esc_html__( 'Upload Azora Logo', 'hey-azora' );
-					?>
+					<?php esc_html_e( 'Override Logo in Site Identity', 'hey-azora' ); ?>
 				</a>
 			</div>
 		</div>
@@ -681,6 +698,10 @@ function hey_azora_render_settings_page() {
 						<label>
 							<input type="checkbox" name="hey_azora_options[show_front_showcase]" value="1" <?php checked( $opts['show_front_showcase'], 1 ); ?> />
 							<span><?php esc_html_e( 'Enable Azora Mouth Spray Showcase on Front Page', 'hey-azora' ); ?></span>
+						</label>
+						<label>
+							<input type="checkbox" name="hey_azora_options[slideshow_autoplay]" value="1" <?php checked( $opts['slideshow_autoplay'], 1 ); ?> />
+							<span><?php esc_html_e( 'Auto-play Front Page Hero Slideshow', 'hey-azora' ); ?></span>
 						</label>
 						<label>
 							<input type="checkbox" name="hey_azora_options[show_front_journal]" value="1" <?php checked( $opts['show_front_journal'], 1 ); ?> />

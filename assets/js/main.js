@@ -3,8 +3,9 @@
  *
  * Implements mutual-exclusion header search popover & mobile nav drawer,
  * programmatic focus entry, mobile nav Tab/Shift+Tab focus trap,
- * Escape focus restoration, click-outside dismissal, and interactive
- * product gallery + pack variant selector.
+ * Escape focus restoration, click-outside dismissal, accessible 3-slide
+ * hero slideshow (arrows, dots, play/pause, swipe, keyboard), and
+ * interactive product gallery + pack variant selector.
  */
 ( function () {
 	'use strict';
@@ -96,6 +97,150 @@
 			}
 		} );
 	}
+
+	// Accessible Front-Page Hero Slideshow.
+	var slideshows = document.querySelectorAll( '[data-hey-azora-slideshow]' );
+	var prefersReduced = window.matchMedia && window.matchMedia( '(prefers-reduced-motion: reduce)' ).matches;
+
+	Array.prototype.forEach.call( slideshows, function ( carousel ) {
+		var slides = Array.prototype.slice.call( carousel.querySelectorAll( '[data-slide-item]' ) );
+		var dots = Array.prototype.slice.call( carousel.querySelectorAll( '[data-slide-to]' ) );
+		var prevBtn = carousel.querySelector( '[data-slide-prev]' );
+		var nextBtn = carousel.querySelector( '[data-slide-next]' );
+		var toggleBtn = carousel.querySelector( '[data-slide-toggle]' );
+		var toggleText = carousel.querySelector( '[data-slide-toggle-text]' );
+		var autoplayAllowed = carousel.getAttribute( 'data-autoplay' ) === '1' && ! prefersReduced;
+
+		if ( slides.length < 2 ) {
+			return;
+		}
+
+		var current = 0;
+		var isPaused = ! autoplayAllowed;
+		var timer = null;
+		var touchStartX = 0;
+
+		function goTo( index ) {
+			var total = slides.length;
+			current = ( ( index % total ) + total ) % total;
+
+			slides.forEach( function ( slide, idx ) {
+				var active = idx === current;
+				slide.classList.toggle( 'is-active', active );
+				slide.setAttribute( 'aria-hidden', active ? 'false' : 'true' );
+			} );
+
+			dots.forEach( function ( dot, idx ) {
+				var active = idx === current;
+				dot.classList.toggle( 'is-active', active );
+				dot.setAttribute( 'aria-selected', active ? 'true' : 'false' );
+			} );
+		}
+
+		function syncToggleUi() {
+			if ( ! toggleBtn ) {
+				return;
+			}
+			toggleBtn.setAttribute( 'aria-pressed', isPaused ? 'true' : 'false' );
+			toggleBtn.setAttribute(
+				'aria-label',
+				isPaused ? ( toggleBtn.getAttribute( 'data-label-play' ) || 'Play' ) : ( toggleBtn.getAttribute( 'data-label-pause' ) || 'Pause' )
+			);
+			if ( toggleText ) {
+				toggleText.textContent = isPaused ? 'Play' : 'Pause';
+			}
+		}
+
+		function stopTimer() {
+			if ( timer ) {
+				window.clearInterval( timer );
+				timer = null;
+			}
+		}
+
+		function startTimer() {
+			stopTimer();
+			if ( isPaused ) {
+				return;
+			}
+			timer = window.setInterval( function () {
+				goTo( current + 1 );
+			}, 5200 );
+		}
+
+		if ( prevBtn ) {
+			prevBtn.addEventListener( 'click', function () {
+				goTo( current - 1 );
+				startTimer();
+			} );
+		}
+
+		if ( nextBtn ) {
+			nextBtn.addEventListener( 'click', function () {
+				goTo( current + 1 );
+				startTimer();
+			} );
+		}
+
+		dots.forEach( function ( dot ) {
+			dot.addEventListener( 'click', function () {
+				var idx = parseInt( dot.getAttribute( 'data-slide-to' ), 10 );
+				if ( ! isNaN( idx ) ) {
+					goTo( idx );
+					startTimer();
+				}
+			} );
+		} );
+
+		if ( toggleBtn ) {
+			toggleBtn.addEventListener( 'click', function () {
+				isPaused = ! isPaused;
+				syncToggleUi();
+				if ( isPaused ) {
+					stopTimer();
+				} else {
+					startTimer();
+				}
+			} );
+		}
+
+		carousel.addEventListener( 'mouseenter', stopTimer );
+		carousel.addEventListener( 'mouseleave', startTimer );
+		carousel.addEventListener( 'focusin', stopTimer );
+		carousel.addEventListener( 'focusout', startTimer );
+
+		carousel.addEventListener( 'keydown', function ( event ) {
+			if ( event.key === 'ArrowLeft' ) {
+				event.preventDefault();
+				goTo( current - 1 );
+				startTimer();
+			} else if ( event.key === 'ArrowRight' ) {
+				event.preventDefault();
+				goTo( current + 1 );
+				startTimer();
+			}
+		} );
+
+		carousel.addEventListener( 'touchstart', function ( event ) {
+			if ( event.touches && event.touches.length > 0 ) {
+				touchStartX = event.touches[ 0 ].clientX;
+			}
+		}, { passive: true } );
+
+		carousel.addEventListener( 'touchend', function ( event ) {
+			if ( ! event.changedTouches || event.changedTouches.length === 0 ) {
+				return;
+			}
+			var deltaX = event.changedTouches[ 0 ].clientX - touchStartX;
+			if ( Math.abs( deltaX ) > 40 ) {
+				goTo( deltaX < 0 ? current + 1 : current - 1 );
+				startTimer();
+			}
+		}, { passive: true } );
+
+		syncToggleUi();
+		startTimer();
+	} );
 
 	// Interactive Product Gallery & Pack Variant Selector.
 	var productContainers = document.querySelectorAll( '[data-hey-azora-product]' );

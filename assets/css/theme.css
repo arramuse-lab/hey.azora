@@ -2601,6 +2601,213 @@ body.hey-azora-sidebar-left .hey-azora-content-layout.has-sidebar .hey-azora-sid
 }
 
 /* ==========================================================================
+   Official Bundled Azora HD Logo & Liquid Glass Crystal Specular System
+   ========================================================================== */
+
+.hey-azora-brand-logo-link {
+	display: inline-flex;
+	align-items: center;
+	text-decoration: none;
+	line-height: 1;
+}
+
+.hey-azora-brand-logo-img {
+	height: clamp(28px, 3.2vw, 38px);
+	width: auto;
+	max-width: min(260px, 56vw);
+	object-fit: contain;
+	display: block;
+}
+
+.hey-azora-footer-logo-img {
+	height: clamp(28px, 3vw, 36px);
+	max-width: 240px;
+}
+
+/* Crystalline Liquid Glass preset: specular rim lighting & deep refractive blur */
+body.hey-azora-preset-liquid-glass .hey-azora-glass {
+	background: linear-gradient(
+		145deg,
+		rgba(var(--az-surface-rgb, 255, 255, 255), calc(var(--az-surface-alpha, 0.44) + 0.16)) 0%,
+		rgba(var(--az-surface-rgb, 255, 255, 255), var(--az-surface-alpha, 0.44)) 100%
+	);
+	-webkit-backdrop-filter: blur(var(--az-blur, 24px)) saturate(185%) brightness(1.04);
+	backdrop-filter: blur(var(--az-blur, 24px)) saturate(185%) brightness(1.04);
+	border: 1px solid rgba(255, 255, 255, 0.65);
+	box-shadow:
+		inset 0 1.5px 1px rgba(255, 255, 255, 0.85),
+		inset 0 -1px 1px rgba(189, 64, 20, 0.06),
+		0 20px 50px rgba(96, 36, 18, 0.10);
+}
+
+body.hey-azora-preset-liquid-glass.hey-azora-borderless .hey-azora-glass {
+	border-color: transparent;
+}
+
+body.hey-azora-preset-liquid-glass .hey-azora-header {
+	background-color: rgba(255, 252, 249, 0.56);
+	-webkit-backdrop-filter: blur(26px) saturate(190%);
+	backdrop-filter: blur(26px) saturate(190%);
+	border-bottom: 1px solid rgba(255, 255, 255, 0.62);
+	box-shadow: inset 0 -1px 0 rgba(58, 20, 18, 0.05);
+}
+
+body.hey-azora-preset-liquid-glass .hey-azora-ingredient-card {
+	background-color: rgba(255, 255, 255, 0.52);
+	border-color: rgba(255, 255, 255, 0.72);
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+/* ==========================================================================
+   Front Page Accessible 3-Slide Hero Slideshow
+   ========================================================================== */
+
+.hey-azora-slideshow-viewport {
+	position: relative;
+	aspect-ratio: 1 / 1;
+	border-radius: calc(var(--az-radius, 20px) - 6px);
+	overflow: hidden;
+	background-color: rgba(255, 197, 168, 0.25);
+}
+
+.hey-azora-slideshow-track {
+	position: relative;
+	width: 100%;
+	height: 100%;
+}
+
+.hey-azora-slide {
+	position: absolute;
+	inset: 0;
+	opacity: 0;
+	visibility: hidden;
+	transform: scale(1.02);
+	transition: opacity 0.45s ease, transform 0.55s ease, visibility 0.45s ease;
+	z-index: 1;
+}
+
+.hey-azora-slide.is-active {
+	opacity: 1;
+	visibility: visible;
+	transform: scale(1);
+	z-index: 2;
+}
+
+.hey-azora-slide-overlay {
+	position: absolute;
+	left: 12px;
+	right: 12px;
+	bottom: 12px;
+	padding: 10px 14px;
+	border-radius: 14px;
+	background: rgba(34, 14, 12, 0.72);
+	-webkit-backdrop-filter: blur(12px);
+	backdrop-filter: blur(12px);
+	color: #fff8f3;
+	border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.hey-azora-slide-badge {
+	display: block;
+	font-size: 0.68rem;
+	font-weight: 800;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: #ffc5a8;
+	margin-bottom: 2px;
+}
+
+.hey-azora-slide-title {
+	display: block;
+	font-size: 0.86rem;
+	font-weight: 700;
+	line-height: 1.3;
+	color: #ffffff;
+}
+
+.hey-azora-slide-arrow {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	z-index: 5;
+	width: 38px;
+	height: 38px;
+	border-radius: 999px;
+	border: 1px solid rgba(255, 255, 255, 0.65);
+	background: rgba(255, 250, 246, 0.82);
+	-webkit-backdrop-filter: blur(10px);
+	backdrop-filter: blur(10px);
+	color: #3a1412;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	padding: 0;
+	box-shadow: 0 6px 16px rgba(58, 20, 18, 0.16);
+	transition: transform 0.16s ease, background-color 0.16s ease;
+}
+
+.hey-azora-slide-arrow:hover {
+	background-color: #ffffff;
+	transform: translateY(-50%) scale(1.06);
+}
+
+.hey-azora-slide-prev {
+	left: 12px;
+}
+
+.hey-azora-slide-next {
+	right: 12px;
+}
+
+.hey-azora-slideshow-footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 12px 6px 4px;
+}
+
+.hey-azora-slide-dots {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.hey-azora-slide-dot {
+	width: 10px;
+	height: 10px;
+	border-radius: 999px;
+	border: none;
+	padding: 0;
+	background-color: var(--az-border-strong);
+	cursor: pointer;
+	transition: width 0.2s ease, background-color 0.2s ease;
+}
+
+.hey-azora-slide-dot.is-active {
+	width: 28px;
+	background-color: var(--az-accent);
+}
+
+.hey-azora-slide-pause {
+	padding: 5px 12px;
+	border-radius: 999px;
+	border: 1px solid var(--az-border-strong);
+	background-color: var(--az-glass-bg-strong);
+	color: var(--az-heading);
+	font-family: var(--az-font-sans);
+	font-size: 0.75rem;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.hey-azora-slide-pause:hover {
+	border-color: var(--az-accent);
+	color: var(--az-accent);
+}
+
+/* ==========================================================================
    WooCommerce Compatibility Polishing
    ========================================================================== */
 

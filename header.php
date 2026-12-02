@@ -2,7 +2,7 @@
 /**
  * Theme Header Template.
  *
- * Includes skip-to-content link, native Custom Logo with editorial AZORA fallback,
+ * Includes skip-to-content link, native Custom Logo with bundled official Azora HD logo default,
  * accessible desktop/mobile navigation, header search popover, and conditional custom header image.
  *
  * @package Azora
@@ -13,12 +13,13 @@ defined( 'ABSPATH' ) || exit;
 $hey_azora_opts        = hey_azora_get_options();
 $hey_azora_svg         = hey_azora_allowed_svg_tags();
 $hey_azora_use_h1      = is_front_page() && is_home() && ! is_paged() && empty( $hey_azora_opts['show_front_showcase'] );
-$hey_azora_brand_tag   = $hey_azora_use_h1 ? 'h1' : 'p';
 $hey_azora_cta_label   = trim( (string) $hey_azora_opts['header_cta_label'] );
 $hey_azora_cta_url     = trim( (string) $hey_azora_opts['header_cta_url'] );
-$hey_azora_subtitle    = trim( (string) $hey_azora_opts['brand_subtitle'] );
 $hey_azora_site_name   = get_bloginfo( 'name' );
-$hey_azora_brand_label = '' !== trim( (string) $hey_azora_site_name ) ? $hey_azora_site_name : 'AZORA';
+$hey_azora_brand_label = '' !== trim( (string) $hey_azora_site_name ) ? $hey_azora_site_name : 'AZORA Official Store';
+$hey_azora_is_dark     = hey_azora_is_dark_scheme( $hey_azora_opts );
+$hey_azora_logo_file   = $hey_azora_is_dark ? 'azora-logo-light.png' : 'azora-logo-dark.png';
+$hey_azora_logo_url    = get_template_directory_uri() . '/assets/images/' . $hey_azora_logo_file;
 ?>
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
@@ -44,19 +45,22 @@ $hey_azora_brand_label = '' !== trim( (string) $hey_azora_site_name ) ? $hey_azo
 					<div class="hey-azora-logo-wrap">
 						<?php the_custom_logo(); ?>
 					</div>
-					<?php if ( $hey_azora_use_h1 ) : ?>
-						<h1 class="screen-reader-text"><?php echo esc_html( $hey_azora_brand_label ); ?></h1>
-					<?php endif; ?>
 				<?php else : ?>
-					<<?php echo tag_escape( $hey_azora_brand_tag ); ?> class="hey-azora-site-title">
-						<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home" class="hey-azora-wordmark-link">
-							<span class="hey-azora-wordmark"><?php echo esc_html( $hey_azora_brand_label ); ?></span>
-							<?php if ( '' !== $hey_azora_subtitle ) : ?>
-								<span class="hey-azora-wordmark-divider" aria-hidden="true"></span>
-								<span class="hey-azora-wordmark-sub"><?php echo esc_html( $hey_azora_subtitle ); ?></span>
-							<?php endif; ?>
-						</a>
-					</<?php echo tag_escape( $hey_azora_brand_tag ); ?>>
+					<a href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home" class="hey-azora-brand-logo-link">
+						<img
+							src="<?php echo esc_url( $hey_azora_logo_url ); ?>"
+							alt="<?php echo esc_attr( $hey_azora_brand_label ); ?>"
+							width="260"
+							height="38"
+							class="hey-azora-brand-logo-img"
+							loading="eager"
+							decoding="sync"
+						/>
+					</a>
+				<?php endif; ?>
+
+				<?php if ( $hey_azora_use_h1 ) : ?>
+					<h1 class="screen-reader-text"><?php echo esc_html( $hey_azora_brand_label ); ?></h1>
 				<?php endif; ?>
 			</div>
 

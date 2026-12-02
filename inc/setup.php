@@ -265,6 +265,7 @@ function hey_azora_icon_svg( $name, $size = 20 ) {
 		'close'         => '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>',
 		'search'        => '<circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/>',
 		'arrow-right'   => '<line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/>',
+		'chevron-left'  => '<polyline points="15 18 9 12 15 6"/>',
 		'chevron-right' => '<polyline points="9 6 15 12 9 18"/>',
 		'sparkles'      => '<path d="M12 3l1.7 4.3L18 9l-4.3 1.7L12 15l-1.7-4.3L6 9l4.3-1.7L12 3z"/><path d="M19 14l.9 2.1L22 17l-2.1.9L19 20l-.9-2.1L16 17l2.1-.9L19 14z"/>',
 		'pocket'        => '<rect x="5" y="3" width="14" height="18" rx="4"/><line x1="9" y1="8" x2="15" y2="8"/><circle cx="12" cy="15" r="2"/>',
