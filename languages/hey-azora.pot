@@ -1,0 +1,1272 @@
+# Copyright (C) 2026 Arramuse Lab
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hey Azora 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/arramuse-lab/hey.azora/issues\n"
+"POT-Creation-Date: 2026-12-02 07:09+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: hey-azora\n"
+
+#: 404.php:15
+msgid "Error 404"
+msgstr ""
+
+#: 404.php:17
+msgid "Oops—This Page Needs a Fresh Refresh."
+msgstr ""
+
+#: 404.php:20
+msgid "Halaman yang kamu cari tidak ditemukan atau sudah dipindahkan. Coba cari di bawah atau kembali ke beranda Azora."
+msgstr ""
+
+#: 404.php:27 search.php:67
+msgid "Back to Azora Home"
+msgstr ""
+
+#: archive.php:20
+msgid "Archive"
+msgstr ""
+
+#: archive.php:49 front-page.php:67 index.php:53 search.php:57
+msgid "Previous"
+msgstr ""
+
+#: archive.php:50 front-page.php:68 index.php:54 search.php:58
+msgid "Next"
+msgstr ""
+
+#: archive.php:56
+msgid "No Posts in This Archive"
+msgstr ""
+
+#: archive.php:57
+msgid "Try searching for another topic or browse our Peach Pop product page."
+msgstr ""
+
+#: comments.php:16
+msgid "Comments"
+msgstr ""
+
+#. translators: 1: comment count number, 2: post title.
+#: comments.php:23
+msgid "%1$s comment on “%2$s”"
+msgid_plural "%1$s comments on “%2$s”"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:45
+msgid "Previous Comments"
+msgstr ""
+
+#: comments.php:46
+msgid "Next Comments"
+msgstr ""
+
+#: comments.php:53
+msgid "Comments are closed."
+msgstr ""
+
+#: footer.php:54
+msgid "Logo Badan POM dan Halal Indonesia"
+msgstr ""
+
+#: footer.php:63
+msgid "Terdaftar Resmi BPOM & Bersertifikat HALAL Indonesia"
+msgstr ""
+
+#: footer.php:75
+msgid "Footer Navigation"
+msgstr ""
+
+#. translators: 1: current year, 2: site name.
+#: footer.php:90
+msgid "© %1$s %2$s. All rights reserved."
+msgstr ""
+
+#: front-page.php:33
+msgid "Stories & Fresh Tips"
+msgstr ""
+
+#: front-page.php:74
+msgid "No stories published yet."
+msgstr ""
+
+#: front-page.php:75
+msgid "Publish your first post in WordPress to populate the Azora Fresh Vibes Journal."
+msgstr ""
+
+#: front-page.php:105 page.php:47 single.php:101
+msgid "Page navigation"
+msgstr ""
+
+#: front-page.php:105 page.php:47 single.php:101
+msgid "Pages:"
+msgstr ""
+
+#: header.php:34
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:63
+msgid "Primary Navigation"
+msgstr ""
+
+#: header.php:84
+msgid "Toggle search"
+msgstr ""
+
+#: header.php:105
+msgid "Toggle navigation menu"
+msgstr ""
+
+#: index.php:23
+msgid "Azora Journal"
+msgstr ""
+
+#: index.php:60
+msgid "Nothing Found"
+msgstr ""
+
+#: index.php:61
+msgid "No posts match your request yet. Try searching below."
+msgstr ""
+
+#: search.php:20
+msgid "Search Results"
+msgstr ""
+
+#. translators: %s: search query string.
+#: search.php:25
+msgid "Results for: “%s”"
+msgstr ""
+
+#: search.php:64
+msgid "No Matching Results"
+msgstr ""
+
+#: search.php:65
+msgid "We could not find anything matching your search. Try a different keyword or return to Azora Home."
+msgstr ""
+
+#: searchform.php:19
+msgid "Search articles, guides, and Azora Mouth Spray product info across this site."
+msgstr ""
+
+#: searchform.php:22
+msgid "Search for:"
+msgstr ""
+
+#: searchform.php:28
+msgid "Cari artikel, varian Peach Pop, tips fresh breath…"
+msgstr ""
+
+#: searchform.php:35
+msgid "Search"
+msgstr ""
+
+#: sidebar.php:17
+msgid "Sidebar"
+msgstr ""
+
+#: sidebar.php:25 template-parts/front-hero.php:37
+msgid "Azora Mouth Spray"
+msgstr ""
+
+#: sidebar.php:31
+msgid "Azora Mouth Spray Peach Pop 10 mL"
+msgstr ""
+
+#: sidebar.php:42
+msgid "HALAL Certified"
+msgstr ""
+
+#: sidebar.php:45
+msgid "Lihat Varian & Bundling"
+msgstr ""
+
+#: sidebar.php:50
+msgid "Search Journal"
+msgstr ""
+
+#. translators: %s: post published date.
+#: single.php:70
+msgid "Published %s"
+msgstr ""
+
+#: single.php:113
+msgid "Tags:"
+msgstr ""
+
+#: single.php:128
+msgid "Previous Story"
+msgstr ""
+
+#: single.php:129
+msgid "Next Story"
+msgstr ""
+
+#: inc/admin-notice.php:72
+msgid "Welcome to Azora — Fresh Breath On The Go!"
+msgstr ""
+
+#: inc/admin-notice.php:73
+msgid "Upload your official Azora brand logo via Site Identity and customize presets, product visuals, and marketplace links in Azora Settings."
+msgstr ""
+
+#: inc/admin-notice.php:77
+msgid "Upload Brand Logo"
+msgstr ""
+
+#: inc/admin-notice.php:80
+msgid "Open Azora Settings"
+msgstr ""
+
+#: inc/admin-notice.php:84
+msgid "Browse WooCommerce on WordPress.org"
+msgstr ""
+
+#: inc/admin-notice.php:88
+msgid "Dismiss notice"
+msgstr ""
+
+#: inc/block-styles-patterns.php:24
+msgid "Peach Glass Card"
+msgstr ""
+
+#: inc/block-styles-patterns.php:32
+msgid "Azora Editorial Quote"
+msgstr ""
+
+#: inc/block-styles-patterns.php:40
+msgid "Azora Soft Pill"
+msgstr ""
+
+#: inc/block-styles-patterns.php:57
+msgid "Azora Product Showcase"
+msgstr ""
+
+#: inc/block-styles-patterns.php:70
+msgid "AZORA MOUTH SPRAY • 10 mL PEACH POP"
+msgstr ""
+
+#: inc/block-styles-patterns.php:71 inc/settings.php:134
+msgid "Fresh Breath, Anytime, Anywhere."
+msgstr ""
+
+#: inc/block-styles-patterns.php:72
+msgid "Pocket size 10 mL dengan formula Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract. Praktis untuk meeting, habis makan, ngopi, date, kuliah, traveling, dan hangout."
+msgstr ""
+
+#: inc/block-styles-patterns.php:73
+msgid "BPOM: NA18261400145"
+msgstr ""
+
+#: inc/block-styles-patterns.php:74
+msgid "HALAL: MUI-LPPOM00150008750926"
+msgstr ""
+
+#: inc/block-styles-patterns.php:80
+msgid "Azora Product Highlight Card"
+msgstr ""
+
+#: inc/block-styles-patterns.php:81
+msgid "A frosted Peach Glass callout summarizing Azora Mouth Spray Peach Pop 10 mL with BPOM and HALAL badges."
+msgstr ""
+
+#: inc/block-styles-patterns.php:96
+msgid "How to Use Azora Mouth Spray"
+msgstr ""
+
+#: inc/block-styles-patterns.php:97
+msgid "Step 1"
+msgstr ""
+
+#: inc/block-styles-patterns.php:98
+msgid "Shake well before use (shake shake shake sebelum dipakai)."
+msgstr ""
+
+#: inc/block-styles-patterns.php:99
+msgid "Step 2"
+msgstr ""
+
+#: inc/block-styles-patterns.php:100
+msgid "Buka tutup & spray 1-2x secukupnya langsung ke dalam mulut."
+msgstr ""
+
+#: inc/block-styles-patterns.php:101
+msgid "Step 3"
+msgstr ""
+
+#: inc/block-styles-patterns.php:102
+msgid "Fresh breath unlocked — done! Instant fresh moment."
+msgstr ""
+
+#: inc/block-styles-patterns.php:103
+msgid "Step 4"
+msgstr ""
+
+#: inc/block-styles-patterns.php:104
+msgid "Pakai kapan saja saat butuh instant fresh vibes sebelum meeting, habis makan, date time, atau on-the-go."
+msgstr ""
+
+#: inc/block-styles-patterns.php:110
+msgid "Azora 4-Step How to Use"
+msgstr ""
+
+#: inc/block-styles-patterns.php:111
+msgid "Ordered 4-step usage guide inside a Peach Glass container."
+msgstr ""
+
+#: inc/block-styles-patterns.php:121 inc/settings.php:146
+msgid "Because smelling fresh is cute, but feeling fresh? That's The Vibe."
+msgstr ""
+
+#: inc/block-styles-patterns.php:122
+msgid "Azora — Fresh Breath On The Go"
+msgstr ""
+
+#: inc/block-styles-patterns.php:128
+msgid "Azora Vibe Editorial Quote"
+msgstr ""
+
+#: inc/block-styles-patterns.php:129
+msgid "Signature Azora quote block styled in editorial serif."
+msgstr ""
+
+#: inc/breadcrumbs.php:24 inc/setup.php:378
+msgid "Home"
+msgstr ""
+
+#: inc/breadcrumbs.php:32
+msgid "Journal"
+msgstr ""
+
+#: inc/breadcrumbs.php:133
+msgid "Author"
+msgstr ""
+
+#. translators: %s: search query string.
+#: inc/breadcrumbs.php:142
+msgid "Search: %s"
+msgstr ""
+
+#: inc/settings.php:21
+msgid "Peach Glass"
+msgstr ""
+
+#: inc/settings.php:22
+msgid "Signature warm peach frosted glass inspired by Azora Peach Pop."
+msgstr ""
+
+#: inc/settings.php:41
+msgid "Cream Editorial"
+msgstr ""
+
+#: inc/settings.php:42
+msgid "Clean ivory cosmetic lookbook with crisp surfaces and hairline frames."
+msgstr ""
+
+#: inc/settings.php:61
+msgid "Mint Fresh"
+msgstr ""
+
+#: inc/settings.php:62
+msgid "Cool botanical glass inspired by Peppermint & Piper Betle Leaf Extract."
+msgstr ""
+
+#: inc/settings.php:81
+msgid "Velvet Night"
+msgstr ""
+
+#: inc/settings.php:82
+msgid "Smoked obsidian-berry dark glass with luminous peach accents."
+msgstr ""
+
+#: inc/settings.php:127
+msgid "Official Store"
+msgstr ""
+
+#: inc/settings.php:128
+msgid "Shop Peach Pop"
+msgstr ""
+
+#: inc/settings.php:132
+msgid "Fresh Vibes Journal"
+msgstr ""
+
+#: inc/settings.php:133
+msgid "Official Store • Varian Peach Pop • 10 mL"
+msgstr ""
+
+#: inc/settings.php:135
+msgid "Kenalan sama Azora Mouth Spray, mouth spray 10 mL yang praktis dibawa ke mana-mana. Tinggal spray saat kamu butuh napas lebih fresh sebelum meeting, habis makan, ngopi, date, hangout, atau literally kapan aja kamu merasa, \"okay I need a refresh.\""
+msgstr ""
+
+#: inc/settings.php:136
+msgid "Order Peach Pop — 10 mL"
+msgstr ""
+
+#: inc/settings.php:138 template-parts/front-store.php:26
+msgid "Cara Pakai"
+msgstr ""
+
+#: inc/settings.php:140 template-parts/front-features.php:21
+msgid "Peach Pop"
+msgstr ""
+
+#: inc/settings.php:141
+msgid "10 mL"
+msgstr ""
+
+#: inc/settings.php:142
+msgid "Daily use, kerja, kuliah, traveling, hangout & aktivitas on-the-go"
+msgstr ""
+
+#: inc/settings.php:145
+msgid "One little spray. Instant fresh moment."
+msgstr ""
+
+#: inc/settings.php:147
+msgid "Azora — Fresh Breath On The Go."
+msgstr ""
+
+#: inc/settings.php:152
+msgid "Single Pack — 10 mL"
+msgstr ""
+
+#: inc/settings.php:154
+msgid "Pocket-size essential untuk daily refresh di tas atau saku."
+msgstr ""
+
+#: inc/settings.php:155
+msgid "Bundling 2 PCS Peach Pop"
+msgstr ""
+
+#: inc/settings.php:157
+msgid "Lebih hemat untuk stok di meja kerja, tas kuliah, dan travel pouch."
+msgstr ""
+
+#: inc/settings.php:317 inc/settings.php:318
+msgid "Azora Settings"
+msgstr ""
+
+#: inc/settings.php:359
+msgid "Select Product Visual"
+msgstr ""
+
+#: inc/settings.php:360
+msgid "Use This Visual"
+msgstr ""
+
+#: inc/settings.php:361
+msgid "Using bundled Azora default visual"
+msgstr ""
+
+#: inc/settings.php:514
+msgid "Hero & Bundle Product Visual"
+msgstr ""
+
+#: inc/settings.php:518
+msgid "How To Use Visual"
+msgstr ""
+
+#: inc/settings.php:522
+msgid "Customer Care / Unboxing Visual"
+msgstr ""
+
+#: inc/settings.php:526
+msgid "Footer Certification Logo (BPOM & HALAL)"
+msgstr ""
+
+#: inc/settings.php:534
+msgid "Azora Theme Settings"
+msgstr ""
+
+#: inc/settings.php:536
+msgid "Customize Azora Peach Glass presets, product details, BPOM/HALAL badges, media visuals, and store checkout links."
+msgstr ""
+
+#: inc/settings.php:543
+msgid "Official Logo Uploaded"
+msgstr ""
+
+#: inc/settings.php:545
+msgid "Logo Ready to Upload"
+msgstr ""
+
+#: inc/settings.php:552
+msgid "Your custom brand logo is active in the site header."
+msgstr ""
+
+#: inc/settings.php:554
+msgid "Showing the editorial AZORA wordmark until you upload your logo in Site Identity."
+msgstr ""
+
+#: inc/settings.php:561
+msgid "Change Logo in Customizer"
+msgstr ""
+
+#: inc/settings.php:562
+msgid "Upload Azora Logo"
+msgstr ""
+
+#: inc/settings.php:574
+msgid "1. Design Presets & Glass Surface"
+msgstr ""
+
+#: inc/settings.php:576
+msgid "Pick a 1-click preset to populate colors, glass blur, opacity, and radius, then fine-tune any token below."
+msgstr ""
+
+#: inc/settings.php:579
+msgid "Visual Presets"
+msgstr ""
+
+#: inc/settings.php:603
+msgid "Blog & Archive Sidebar"
+msgstr ""
+
+#: inc/settings.php:605
+msgid "Right Sidebar"
+msgstr ""
+
+#: inc/settings.php:606
+msgid "Left Sidebar"
+msgstr ""
+
+#: inc/settings.php:607
+msgid "No Sidebar (Single Column)"
+msgstr ""
+
+#: inc/settings.php:614
+msgid "Non-Border Glass Cards"
+msgstr ""
+
+#: inc/settings.php:618
+msgid "Smooth Radial Peach Ambient Glow"
+msgstr ""
+
+#: inc/settings.php:624
+msgid "Corner Radius"
+msgstr ""
+
+#: inc/settings.php:632
+msgid "Surface Opacity"
+msgstr ""
+
+#: inc/settings.php:640
+msgid "Backdrop Glass Blur"
+msgstr ""
+
+#: inc/settings.php:647
+msgid "Palette Tokens (WCAG AA Defaults)"
+msgstr ""
+
+#: inc/settings.php:651
+msgid "Canvas Background"
+msgstr ""
+
+#: inc/settings.php:652
+msgid "Glass Surface Tint"
+msgstr ""
+
+#: inc/settings.php:653
+msgid "Primary Accent"
+msgstr ""
+
+#: inc/settings.php:654
+msgid "Accent Hover"
+msgstr ""
+
+#: inc/settings.php:655
+msgid "Heading Ink"
+msgstr ""
+
+#: inc/settings.php:656
+msgid "Body Text"
+msgstr ""
+
+#: inc/settings.php:657
+msgid "Muted Metadata"
+msgstr ""
+
+#: inc/settings.php:677
+msgid "2. Azora Product Showcase & Certifications"
+msgstr ""
+
+#: inc/settings.php:683
+msgid "Enable Azora Mouth Spray Showcase on Front Page"
+msgstr ""
+
+#: inc/settings.php:687
+msgid "Show Latest Journal Posts Section on Front Page"
+msgstr ""
+
+#: inc/settings.php:692
+msgid "Header Wordmark Subtitle"
+msgstr ""
+
+#: inc/settings.php:697
+msgid "Header CTA Button Label"
+msgstr ""
+
+#: inc/settings.php:702
+msgid "Header CTA URL or #Anchor"
+msgstr ""
+
+#: inc/settings.php:707
+msgid "Hero Eyebrow Pill"
+msgstr ""
+
+#: inc/settings.php:712
+msgid "Hero Headline (H1)"
+msgstr ""
+
+#: inc/settings.php:717
+msgid "Hero Product Story"
+msgstr ""
+
+#: inc/settings.php:722
+msgid "Hero Primary CTA Label"
+msgstr ""
+
+#: inc/settings.php:727
+msgid "Hero Primary CTA URL / #Anchor"
+msgstr ""
+
+#: inc/settings.php:732
+msgid "Hero Secondary CTA Label"
+msgstr ""
+
+#: inc/settings.php:737
+msgid "Hero Secondary CTA URL / #Anchor"
+msgstr ""
+
+#: inc/settings.php:742
+msgid "Product Variant"
+msgstr ""
+
+#: inc/settings.php:747
+msgid "Net Volume (Isi)"
+msgstr ""
+
+#: inc/settings.php:752
+msgid "BPOM Registration Number"
+msgstr ""
+
+#: inc/settings.php:757
+msgid "HALAL Certificate Number"
+msgstr ""
+
+#: inc/settings.php:762
+msgid "Recommended Occasions (Cocok Untuk)"
+msgstr ""
+
+#: inc/settings.php:767
+msgid "Vibe Banner Lead Line"
+msgstr ""
+
+#: inc/settings.php:772
+msgid "Vibe Banner Quote"
+msgstr ""
+
+#: inc/settings.php:777
+msgid "Journal Section Heading"
+msgstr ""
+
+#: inc/settings.php:782
+msgid "Footer Brand Tagline"
+msgstr ""
+
+#: inc/settings.php:789
+msgid "3. Product Visuals (WordPress Media Library)"
+msgstr ""
+
+#: inc/settings.php:791
+msgid "Leave empty to use the bundled Azora Mouth Spray product visuals, or choose replacement images from your Media Library."
+msgstr ""
+
+#: inc/settings.php:810
+msgid "Choose Image"
+msgstr ""
+
+#: inc/settings.php:811
+msgid "Reset Default"
+msgstr ""
+
+#: inc/settings.php:819
+msgid "4. Official Store Packages & Order Links"
+msgstr ""
+
+#: inc/settings.php:821
+msgid "Add your Shopee, Tokopedia, TikTok Shop, WhatsApp, or WooCommerce links to activate direct buy buttons on the product cards."
+msgstr ""
+
+#: inc/settings.php:826
+msgid "Single Pack Title"
+msgstr ""
+
+#: inc/settings.php:830
+msgid "Single Pack Price (Optional)"
+msgstr ""
+
+#: inc/settings.php:834
+msgid "Single Pack Description"
+msgstr ""
+
+#: inc/settings.php:838
+msgid "Bundling Pack Title"
+msgstr ""
+
+#: inc/settings.php:842
+msgid "Bundling Pack Price (Optional)"
+msgstr ""
+
+#: inc/settings.php:846
+msgid "Bundling Pack Description"
+msgstr ""
+
+#: inc/settings.php:850
+msgid "Shopee Official Store URL"
+msgstr ""
+
+#: inc/settings.php:854
+msgid "TikTok Shop URL"
+msgstr ""
+
+#: inc/settings.php:858
+msgid "Tokopedia Official Store URL"
+msgstr ""
+
+#: inc/settings.php:862
+msgid "WhatsApp Order URL"
+msgstr ""
+
+#: inc/settings.php:866
+msgid "Custom Checkout / WooCommerce Shop URL"
+msgstr ""
+
+#: inc/settings.php:872
+msgid "Save Azora Settings"
+msgstr ""
+
+#: inc/setup.php:87
+msgid "Primary Menu"
+msgstr ""
+
+#: inc/setup.php:88
+msgid "Social Links Menu"
+msgstr ""
+
+#: inc/setup.php:89
+msgid "Footer Menu"
+msgstr ""
+
+#: inc/setup.php:101
+msgid "Journal Sidebar"
+msgstr ""
+
+#: inc/setup.php:103
+msgid "Displayed beside blog listings, archives, and single posts when sidebar is enabled."
+msgstr ""
+
+#: inc/setup.php:180
+msgid "(Untitled)"
+msgstr ""
+
+#: inc/setup.php:346
+msgid "Social Links"
+msgstr ""
+
+#: inc/setup.php:380
+msgid "Why Azora"
+msgstr ""
+
+#: inc/setup.php:381
+msgid "Ingredients"
+msgstr ""
+
+#: inc/setup.php:382
+msgid "How to Use"
+msgstr ""
+
+#: inc/setup.php:383 template-parts/front-store.php:20
+msgid "Produk"
+msgstr ""
+
+#: inc/setup.php:470
+msgid "Shopee Official"
+msgstr ""
+
+#: inc/setup.php:471
+msgid "TikTok Shop"
+msgstr ""
+
+#: inc/setup.php:472
+msgid "Tokopedia Official"
+msgstr ""
+
+#: inc/setup.php:473
+msgid "Order via WhatsApp"
+msgstr ""
+
+#: inc/setup.php:474
+msgid "Official Web Store"
+msgstr ""
+
+#: inc/setup.php:491
+msgid "Visit Official Store"
+msgstr ""
+
+#: template-parts/breadcrumbs.php:18
+msgid "Breadcrumb"
+msgstr ""
+
+#: template-parts/front-features.php:15
+msgid "10 mL Mini"
+msgstr ""
+
+#: template-parts/front-features.php:16
+msgid "Pocket Size 10 mL"
+msgstr ""
+
+#: template-parts/front-features.php:17
+msgid "Mini, ringan & travel-friendly. Praktis masuk saku tanpa bikin berat atau makan tempat."
+msgstr ""
+
+#: template-parts/front-features.php:22
+msgid "Fresh Fruity Flavors"
+msgstr ""
+
+#: template-parts/front-features.php:23
+msgid "Sensasi buah peach segar yang ringan dan bikin momen refresh terasa jauh lebih fun."
+msgstr ""
+
+#: template-parts/front-features.php:27
+msgid "Active Blend"
+msgstr ""
+
+#: template-parts/front-features.php:28
+msgid "4 Key Natural Extracts"
+msgstr ""
+
+#: template-parts/front-features.php:29
+msgid "With Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract untuk kesegaran napas optimal."
+msgstr ""
+
+#: template-parts/front-features.php:33
+msgid "Anytime"
+msgstr ""
+
+#: template-parts/front-features.php:34 template-parts/front-hero.php:22
+msgid "On-The-Go Essential"
+msgstr ""
+
+#: template-parts/front-features.php:35
+msgid "Masuk pouch, pocket, atau tas kecil kamu. One little spray, instant fresh moment kapan saja."
+msgstr ""
+
+#: template-parts/front-features.php:42
+msgid "Xylitol"
+msgstr ""
+
+#: template-parts/front-features.php:43
+msgid "Fresh Sweet Balance"
+msgstr ""
+
+#: template-parts/front-features.php:44
+msgid "Memberi rasa manis segar yang ringan dan membantu menjaga kebersihan serta kenyamanan mulut."
+msgstr ""
+
+#: template-parts/front-features.php:48
+msgid "Peppermint"
+msgstr ""
+
+#: template-parts/front-features.php:49
+msgid "Instant Cooling Burst"
+msgstr ""
+
+#: template-parts/front-features.php:50
+msgid "Menghadirkan sensasi dingin instan yang langsung menyegarkan napas setelah makan atau ngopi."
+msgstr ""
+
+#: template-parts/front-features.php:54
+msgid "Propolis"
+msgstr ""
+
+#: template-parts/front-features.php:55
+msgid "Natural Soothing Care"
+msgstr ""
+
+#: template-parts/front-features.php:56
+msgid "Ekstrak alami pelindung yang merawat rongga mulut tetap nyaman untuk pemakaian harian."
+msgstr ""
+
+#: template-parts/front-features.php:60
+msgid "Piper Betle Leaf Extract"
+msgstr ""
+
+#: template-parts/front-features.php:61
+msgid "Botanical Odor Control"
+msgstr ""
+
+#: template-parts/front-features.php:62
+msgid "Ekstrak daun sirih pilihan yang membantu menjaga napas terasa segar dan percaya diri lebih lama."
+msgstr ""
+
+#: template-parts/front-features.php:69
+msgid "Why Azora?"
+msgstr ""
+
+#: template-parts/front-features.php:71
+msgid "One Little Spray. Instant Fresh Moment."
+msgstr ""
+
+#: template-parts/front-features.php:74
+msgid "Dirancang khusus buat gaya hidup aktif—ringkas, wangi fruity yang fun, dan nyaman dipakai di setiap kesempatan."
+msgstr ""
+
+#: template-parts/front-features.php:99
+msgid "Hero Formula"
+msgstr ""
+
+#: template-parts/front-features.php:101
+msgid "With Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract"
+msgstr ""
+
+#: template-parts/front-features.php:104
+msgid "Perpaduan empat bahan aktif pilihan dalam satu botol mini 10 mL untuk kesegaran instan tanpa rasa menyengat."
+msgstr ""
+
+#: template-parts/front-hero.php:16
+msgid "Daily Use"
+msgstr ""
+
+#: template-parts/front-hero.php:17
+msgid "Before Meeting"
+msgstr ""
+
+#: template-parts/front-hero.php:18
+msgid "Habis Makan & Ngopi"
+msgstr ""
+
+#: template-parts/front-hero.php:19
+msgid "Kuliah & Kerja"
+msgstr ""
+
+#: template-parts/front-hero.php:20
+msgid "Date Time"
+msgstr ""
+
+#: template-parts/front-hero.php:21
+msgid "Traveling & Hangout"
+msgstr ""
+
+#: template-parts/front-hero.php:60
+msgid "Product Certifications"
+msgstr ""
+
+#: template-parts/front-hero.php:67
+msgid "Terdaftar BPOM"
+msgstr ""
+
+#: template-parts/front-hero.php:79
+msgid "Tersertifikasi HALAL"
+msgstr ""
+
+#: template-parts/front-hero.php:94
+msgid "Azora Mouth Spray Peach Pop 10 mL pocket spray bottles"
+msgstr ""
+
+#: template-parts/front-hero.php:102 template-parts/front-store.php:179 template-parts/front-store.php:249
+msgid "Varian"
+msgstr ""
+
+#: template-parts/front-hero.php:106 template-parts/front-store.php:253
+msgid "Isi Bersih"
+msgstr ""
+
+#: template-parts/front-hero.php:110
+msgid "Formula"
+msgstr ""
+
+#: template-parts/front-hero.php:111
+msgid "4 Active Extracts"
+msgstr ""
+
+#: template-parts/front-hero.php:118
+msgid "Ideal Occasions"
+msgstr ""
+
+#: template-parts/front-how-to-use.php:14
+msgid "STEP 01"
+msgstr ""
+
+#: template-parts/front-how-to-use.php:15
+msgid "Shake well before use"
+msgstr ""
+
+#: template-parts/front-how-to-use.php:16
+msgid "Shake shake shake botol Azora sebelum dipakai agar aroma Peach Pop dan bahan aktif tercampur merata."
+msgstr ""
+
+#: template-parts/front-how-to-use.php:19
+msgid "STEP 02"
+msgstr ""
+
+#: template-parts/front-how-to-use.php:20
+msgid "Buka tutup & Spray 1–2x"
+msgstr ""
+
+#: template-parts/front-how-to-use.php:21
+msgid "Arahkan nozzle dan semprotkan secukupnya langsung ke dalam mulut secara praktis."
+msgstr ""
+
+#: template-parts/front-how-to-use.php:24
+msgid "STEP 03"
+msgstr ""
+
+#: template-parts/front-how-to-use.php:25
+msgid "Fresh breath unlocked — Done!"
+msgstr ""
+
+#: template-parts/front-how-to-use.php:26
+msgid "One little spray. Instant fresh moment. Langsung terasa segar tanpa perlu kumur."
+msgstr ""
+
+#: template-parts/front-how-to-use.php:29
+msgid "STEP 04"
+msgstr ""
+
+#: template-parts/front-how-to-use.php:30
+msgid "Pakai kapan saja on the go"
+msgstr ""
+
+#: template-parts/front-how-to-use.php:31
+msgid "Sebelum meeting, habis makan, ngopi, kuliah, date time, traveling, hangout, atau kapan pun kamu butuh refresh."
+msgstr ""
+
+#: template-parts/front-how-to-use.php:44
+msgid "How to use Azora Mouth Spray in four simple steps"
+msgstr ""
+
+#: template-parts/front-how-to-use.php:53
+msgid "How to Use?"
+msgstr ""
+
+#: template-parts/front-how-to-use.php:55
+msgid "Shake, Spray, Fresh Breath Unlocked."
+msgstr ""
+
+#: template-parts/front-how-to-use.php:58
+msgid "Ritual cepat dalam hitungan detik saat kamu merasa, \"okay I need a refresh.\""
+msgstr ""
+
+#: template-parts/front-store.php:18
+msgid "Azora Mouth Spray Peach Pop 10 mL — Bundling 2 PCS"
+msgstr ""
+
+#: template-parts/front-store.php:19
+msgid "Azora Mouth Spray — Peach Pop (10 mL & Bundling 2 PCS)"
+msgstr ""
+
+#: template-parts/front-store.php:24
+msgid "Cara pakai Azora Mouth Spray dalam 4 langkah mudah"
+msgstr ""
+
+#: template-parts/front-store.php:25
+msgid "How To Use — Shake, Spray 1–2x, Fresh Breath Unlocked"
+msgstr ""
+
+#: template-parts/front-store.php:30
+msgid "Garansi layanan Azora Official Store dan panduan unboxing"
+msgstr ""
+
+#: template-parts/front-store.php:31
+msgid "Official Store Care — Garansi Pengiriman & Unboxing"
+msgstr ""
+
+#: template-parts/front-store.php:32
+msgid "Garansi"
+msgstr ""
+
+#: template-parts/front-store.php:42
+msgid "Video Unboxing Paket"
+msgstr ""
+
+#: template-parts/front-store.php:43
+msgid "Rekam proses pembukaan paket dari kondisi tersegel secara utuh tanpa terpotong."
+msgstr ""
+
+#: template-parts/front-store.php:47
+msgid "Foto Produk Secara Lengkap & Jelas"
+msgstr ""
+
+#: template-parts/front-store.php:48
+msgid "Abadikan kondisi seluruh produk yang kamu terima dengan pencahayaan jelas."
+msgstr ""
+
+#: template-parts/front-store.php:52
+msgid "Foto Resi Yang Menempel Pada Kemasan"
+msgstr ""
+
+#: template-parts/front-store.php:53
+msgid "Pastikan nomor resi pengiriman pada paket terlihat jelas untuk verifikasi cepat."
+msgstr ""
+
+#: template-parts/front-store.php:60
+msgid "Produk Azora Official Store"
+msgstr ""
+
+#. translators: 1: variant name, 2: volume.
+#: template-parts/front-store.php:65
+msgid "Azora Mouth Spray — %1$s (%2$s)"
+msgstr ""
+
+#: template-parts/front-store.php:95
+msgid "Galeri Foto Produk Azora"
+msgstr ""
+
+#: template-parts/front-store.php:126
+msgid "BPOM & HALAL"
+msgstr ""
+
+#: template-parts/front-store.php:130
+msgid "Azora Mouth Spray — Fresh Breath, Anytime, Anywhere"
+msgstr ""
+
+#: template-parts/front-store.php:136
+msgid "Pilih Paket Pembelian"
+msgstr ""
+
+#: template-parts/front-store.php:144
+msgid "Single Pack • 10 mL"
+msgstr ""
+
+#: template-parts/front-store.php:148
+msgid "1 Botol • 10 mL"
+msgstr ""
+
+#: template-parts/front-store.php:157
+msgid "2 × 10 mL (Bundling 2 PCS)"
+msgstr ""
+
+#: template-parts/front-store.php:159
+msgid "Bundling 2 PCS • Best Value"
+msgstr ""
+
+#: template-parts/front-store.php:161
+msgid "Best Value"
+msgstr ""
+
+#: template-parts/front-store.php:164
+msgid "2 Botol • 20 mL Total"
+msgstr ""
+
+#: template-parts/front-store.php:175
+msgid "Isi"
+msgstr ""
+
+#: template-parts/front-store.php:183
+msgid "Active Extracts"
+msgstr ""
+
+#: template-parts/front-store.php:184
+msgid "Xylitol, Peppermint, Propolis & Piper Betle Leaf Extract"
+msgstr ""
+
+#: template-parts/front-store.php:187 template-parts/front-store.php:257
+msgid "BPOM"
+msgstr ""
+
+#: template-parts/front-store.php:191 template-parts/front-store.php:295
+msgid "HALAL"
+msgstr ""
+
+#: template-parts/front-store.php:211
+msgid "Cek Garansi Official Store"
+msgstr ""
+
+#: template-parts/front-store.php:216
+msgid "Atur Link Shopee / WA / Harga"
+msgstr ""
+
+#: template-parts/front-store.php:232
+msgid "Azora Mouth Spray Single Pack 10 mL Peach Pop"
+msgstr ""
+
+#: template-parts/front-store.php:240
+msgid "Daily Essential"
+msgstr ""
+
+#: template-parts/front-store.php:270
+msgid "Azora Mouth Spray Bundling 2 PCS Peach Pop"
+msgstr ""
+
+#: template-parts/front-store.php:278
+msgid "Best Value • Bundling"
+msgstr ""
+
+#: template-parts/front-store.php:280
+msgid "2 × 10 mL"
+msgstr ""
+
+#: template-parts/front-store.php:287
+msgid "Isi Paket"
+msgstr ""
+
+#: template-parts/front-store.php:288
+msgid "2 PCS Peach Pop (20 mL Total)"
+msgstr ""
+
+#: template-parts/front-store.php:291
+msgid "Cocok Untuk"
+msgstr ""
+
+#: template-parts/front-store.php:292
+msgid "Kerja, Kuliah, Traveling & Hangout"
+msgstr ""
+
+#: template-parts/front-store.php:313
+msgid "Azora Official Store customer care and unboxing checklist"
+msgstr ""
+
+#: template-parts/front-store.php:320
+msgid "Azora Official Store Care"
+msgstr ""
+
+#: template-parts/front-store.php:322
+msgid "Kalau Produk Yang Kamu Terima Rusak, Kurang Lengkap, atau Tidak Sesuai"
+msgstr ""
+
+#: template-parts/front-store.php:325
+msgid "Yuk, siapin beberapa data ini biar tim Azora Official Store bisa bantu kamu lebih cepat!"
+msgstr ""
+
+#: template-parts/front-store.php:346
+msgid "Azora Signature Statement"
+msgstr ""
+
+#: template-parts/more-stories.php:27
+msgid "Keep Reading"
+msgstr ""
+
+#: template-parts/more-stories.php:28
+msgid "More Fresh Stories"
+msgstr ""
+
+#: template-parts/post-card.php:34
+msgid "Featured"
+msgstr ""
+
+#. translators: %s: author display name.
+#: template-parts/post-card.php:63
+msgid "By %s"
+msgstr ""
+
+#: template-parts/post-card.php:69
+msgid "Read more"
+msgstr ""

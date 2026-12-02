@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Azora Author Avatar">
+  <defs>
+    <linearGradient id="azoraAvatarBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD4BD"/>
+      <stop offset="100%" stop-color="#F27E48"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="60" fill="url(#azoraAvatarBg)"/>
+  <circle cx="60" cy="46" r="20" fill="#FFF7F2" fill-opacity="0.92"/>
+  <path d="M26 104c4-20 18-32 34-32s30 12 34 32" fill="#FFF7F2" fill-opacity="0.92"/>
+</svg>

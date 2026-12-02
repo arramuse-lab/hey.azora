@@ -1,0 +1,2628 @@
+/*
+ * Azora Theme — Front-End Stylesheet
+ * Semantic prefix: .hey-azora-*
+ * Powered by :root custom properties emitted via inc/settings.php.
+ */
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+	-webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
+}
+
+body {
+	margin: 0;
+	font-family: var(--az-font-sans, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif);
+	font-size: 1rem;
+	line-height: 1.68;
+	color: var(--az-body, #4e2521);
+	background-color: var(--az-bg, #fff1e8);
+	overflow-x: clip;
+	position: relative;
+	min-height: 100vh;
+}
+
+img,
+svg,
+video,
+iframe {
+	max-width: 100%;
+}
+
+img {
+	height: auto;
+	display: block;
+}
+
+a {
+	color: var(--az-accent, #bd4014);
+	text-decoration-thickness: 1.5px;
+	text-underline-offset: 0.22em;
+	transition: color 0.18s ease, opacity 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+a:hover {
+	color: var(--az-accent-hover, #9d320d);
+}
+
+:focus-visible {
+	outline: 2.5px solid var(--az-accent, #bd4014);
+	outline-offset: 3px;
+}
+
+/* ==========================================================================
+   Accessibility & WordPress Core Utility Classes
+   ========================================================================== */
+
+.screen-reader-text {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute !important;
+	width: 1px;
+	word-wrap: normal !important;
+}
+
+.screen-reader-text:focus,
+.hey-azora-skip-link:focus {
+	background-color: var(--az-surface, #fff9f5);
+	border: 2px solid var(--az-accent, #bd4014);
+	border-radius: 999px;
+	box-shadow: var(--az-shadow-lift);
+	clip: auto !important;
+	clip-path: none;
+	color: var(--az-heading, #3a1412);
+	display: inline-block;
+	font-size: 0.92rem;
+	font-weight: 700;
+	height: auto;
+	left: 16px;
+	line-height: normal;
+	padding: 12px 20px;
+	text-decoration: none;
+	top: 16px;
+	width: auto;
+	z-index: 100000;
+}
+
+/* ==========================================================================
+   Smooth Radial Ambient Peach Glow (Zero Grid/Boxed Lines)
+   ========================================================================== */
+
+.hey-azora-ambient-layer {
+	display: none;
+	position: fixed;
+	inset: 0;
+	pointer-events: none;
+	z-index: 0;
+	background:
+		radial-gradient(48vw 48vw at 8% 10%, var(--az-glow-a), transparent 68%),
+		radial-gradient(42vw 42vw at 92% 16%, var(--az-glow-b), transparent 66%),
+		radial-gradient(54vw 50vw at 52% 88%, var(--az-glow-c), transparent 72%);
+}
+
+body.hey-azora-glow .hey-azora-ambient-layer {
+	display: block;
+}
+
+.hey-azora-site {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+}
+
+.hey-azora-main {
+	flex: 1 0 auto;
+}
+
+.hey-azora-main:focus {
+	outline: none;
+}
+
+.hey-azora-container {
+	width: 100%;
+	max-width: 1200px;
+	margin-inline: auto;
+	padding-inline: clamp(16px, 3vw, 32px);
+}
+
+/* ==========================================================================
+   Glass Surface Tokens & Borderless Mode
+   ========================================================================== */
+
+.hey-azora-glass {
+	background-color: var(--az-glass-bg, rgba(255, 249, 245, 0.74));
+	-webkit-backdrop-filter: blur(var(--az-blur, 18px)) saturate(135%);
+	backdrop-filter: blur(var(--az-blur, 18px)) saturate(135%);
+	border: 1px solid var(--az-border, rgba(58, 20, 18, 0.12));
+	border-radius: var(--az-radius, 20px);
+	box-shadow: var(--az-shadow-soft);
+}
+
+body.hey-azora-borderless .hey-azora-glass,
+body.hey-azora-borderless .hey-azora-header,
+body.hey-azora-borderless .hey-azora-nav .sub-menu,
+body.hey-azora-borderless .hey-azora-ingredient-card {
+	border-color: transparent;
+}
+
+/* ==========================================================================
+   Buttons & Pills
+   ========================================================================== */
+
+.hey-azora-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 11px 22px;
+	border-radius: 999px;
+	font-family: var(--az-font-sans);
+	font-size: 0.94rem;
+	font-weight: 700;
+	line-height: 1.2;
+	text-decoration: none;
+	cursor: pointer;
+	border: 1.5px solid transparent;
+	white-space: nowrap;
+}
+
+.hey-azora-btn-lg {
+	padding: 14px 26px;
+	font-size: 0.98rem;
+}
+
+.hey-azora-btn-block {
+	width: 100%;
+}
+
+.hey-azora-btn-primary {
+	background-color: var(--az-accent, #bd4014);
+	color: var(--az-accent-fg, #ffffff);
+	box-shadow: 0 10px 24px rgba(var(--az-accent-rgb, 189, 64, 20), 0.25);
+}
+
+.hey-azora-btn-primary:hover {
+	background-color: var(--az-accent-hover, #9d320d);
+	color: var(--az-accent-fg, #ffffff);
+	transform: translateY(-1px);
+}
+
+.hey-azora-btn-ghost {
+	background-color: var(--az-glass-bg-strong);
+	color: var(--az-heading, #3a1412);
+	border-color: var(--az-border-strong);
+}
+
+.hey-azora-btn-ghost:hover {
+	border-color: var(--az-accent, #bd4014);
+	color: var(--az-accent, #bd4014);
+	transform: translateY(-1px);
+}
+
+.hey-azora-pill-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	padding: 6px 14px;
+	border-radius: 999px;
+	background-color: var(--az-accent-soft);
+	color: var(--az-accent);
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	margin: 0 0 16px;
+	max-width: 100%;
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-eyebrow {
+	display: inline-block;
+	font-size: 0.78rem;
+	font-weight: 800;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--az-accent);
+	margin-bottom: 10px;
+}
+
+.hey-azora-mini-tag {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 999px;
+	background-color: var(--az-accent-soft);
+	color: var(--az-accent);
+	font-size: 0.75rem;
+	font-weight: 700;
+}
+
+/* ==========================================================================
+   Header & Multi-Level Accessible Navigation (Depth 3)
+   ========================================================================== */
+
+.hey-azora-header {
+	position: sticky;
+	top: 0;
+	z-index: 40;
+	background-color: var(--az-glass-bg-strong);
+	-webkit-backdrop-filter: blur(var(--az-blur, 18px)) saturate(140%);
+	backdrop-filter: blur(var(--az-blur, 18px)) saturate(140%);
+	border-bottom: 1px solid var(--az-border);
+}
+
+body.admin-bar .hey-azora-header {
+	top: 32px;
+}
+
+@media (max-width: 782px) {
+	body.admin-bar .hey-azora-header {
+		top: 46px;
+	}
+}
+
+.hey-azora-header-inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 18px;
+	min-height: 74px;
+	padding-block: 10px;
+}
+
+.hey-azora-brand {
+	min-width: 0;
+	flex-shrink: 0;
+}
+
+.hey-azora-logo-wrap .custom-logo-link {
+	display: inline-flex;
+	align-items: center;
+}
+
+.hey-azora-logo-wrap .custom-logo {
+	max-height: 44px;
+	width: auto;
+	object-fit: contain;
+}
+
+.hey-azora-site-title {
+	margin: 0;
+	line-height: 1;
+}
+
+.hey-azora-wordmark-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 12px;
+	text-decoration: none;
+	color: var(--az-heading);
+}
+
+.hey-azora-wordmark-link:hover {
+	color: var(--az-accent);
+}
+
+.hey-azora-wordmark {
+	font-family: var(--az-font-serif);
+	font-size: clamp(1.6rem, 2.5vw, 2rem);
+	font-weight: 600;
+	letter-spacing: 0.22em;
+	text-transform: uppercase;
+	line-height: 1;
+}
+
+.hey-azora-wordmark-divider {
+	width: 1px;
+	height: 22px;
+	background-color: var(--az-border-strong);
+}
+
+.hey-azora-wordmark-sub {
+	font-family: var(--az-font-sans);
+	font-size: 0.68rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--az-muted);
+	max-width: 90px;
+	line-height: 1.2;
+}
+
+.hey-azora-nav-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.hey-azora-nav-list > li {
+	position: relative;
+}
+
+.hey-azora-nav-list a {
+	display: inline-flex;
+	align-items: center;
+	padding: 8px 13px;
+	border-radius: 999px;
+	color: var(--az-heading);
+	text-decoration: none;
+	font-size: 0.92rem;
+	font-weight: 600;
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-nav-list a:hover,
+.hey-azora-nav-list .current-menu-item > a,
+.hey-azora-nav-list .current_page_item > a {
+	color: var(--az-accent);
+	background-color: var(--az-accent-soft);
+}
+
+/* Desktop depth-2 and depth-3 dropdowns via :hover and :focus-within */
+@media (min-width: 961px) {
+	.hey-azora-nav-list .sub-menu {
+		list-style: none;
+		margin: 0;
+		padding: 8px;
+		position: absolute;
+		top: calc(100% + 6px);
+		left: 0;
+		min-width: 220px;
+		background-color: var(--az-surface);
+		border: 1px solid var(--az-border);
+		border-radius: var(--az-radius-sm, 12px);
+		box-shadow: var(--az-shadow-lift);
+		opacity: 0;
+		visibility: hidden;
+		transform: translateY(6px);
+		transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+		z-index: 60;
+	}
+
+	.hey-azora-nav-list .sub-menu .sub-menu {
+		top: -8px;
+		left: calc(100% + 6px);
+	}
+
+	.hey-azora-nav-list li:hover > .sub-menu,
+	.hey-azora-nav-list li:focus-within > .sub-menu {
+		opacity: 1;
+		visibility: visible;
+		transform: translateY(0);
+	}
+
+	.hey-azora-nav-list .sub-menu li {
+		position: relative;
+	}
+
+	.hey-azora-nav-list .sub-menu a {
+		display: block;
+		width: 100%;
+		border-radius: 8px;
+		padding: 9px 12px;
+	}
+}
+
+.hey-azora-header-actions {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-shrink: 0;
+}
+
+.hey-azora-icon-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 42px;
+	height: 42px;
+	border-radius: 999px;
+	border: 1px solid var(--az-border);
+	background-color: var(--az-glass-bg);
+	color: var(--az-heading);
+	cursor: pointer;
+	padding: 0;
+	transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.hey-azora-icon-btn:hover {
+	border-color: var(--az-accent);
+	color: var(--az-accent);
+}
+
+.hey-azora-menu-toggle {
+	display: none;
+}
+
+.hey-azora-menu-toggle .hey-azora-icon-close {
+	display: none;
+}
+
+.hey-azora-menu-toggle[aria-expanded="true"] .hey-azora-icon-open {
+	display: none;
+}
+
+.hey-azora-menu-toggle[aria-expanded="true"] .hey-azora-icon-close {
+	display: inline-flex;
+}
+
+/* Search Popover */
+.hey-azora-search-popover {
+	border-top: 1px solid var(--az-border);
+	background-color: var(--az-surface);
+	padding-block: 16px;
+}
+
+.hey-azora-search-form {
+	display: flex;
+	gap: 10px;
+	align-items: stretch;
+	max-width: 680px;
+	width: 100%;
+}
+
+.hey-azora-search-input {
+	flex: 1 1 auto;
+	min-width: 0;
+	padding: 12px 16px;
+	border-radius: 999px;
+	border: 1.5px solid var(--az-border-strong);
+	background-color: var(--az-input-bg);
+	color: var(--az-heading);
+	font-family: var(--az-font-sans);
+	font-size: 0.96rem;
+}
+
+.hey-azora-search-input::placeholder {
+	color: var(--az-muted);
+}
+
+.hey-azora-search-input:focus {
+	outline: none;
+	border-color: var(--az-accent);
+	box-shadow: 0 0 0 3px var(--az-accent-soft);
+}
+
+/* Conditional Custom Header Image */
+.hey-azora-custom-header {
+	padding-top: 20px;
+}
+
+.hey-azora-custom-header-frame {
+	overflow: hidden;
+	border-radius: var(--az-radius);
+	border: 1px solid var(--az-border);
+}
+
+.hey-azora-custom-header-img {
+	width: 100%;
+	height: auto;
+	object-fit: cover;
+}
+
+/* Mobile Navigation Drawer */
+@media (max-width: 960px) {
+	.hey-azora-menu-toggle {
+		display: inline-flex;
+	}
+
+	.hey-azora-header-cta {
+		display: none;
+	}
+
+	.hey-azora-nav {
+		display: none;
+		position: absolute;
+		top: 100%;
+		left: 0;
+		right: 0;
+		background-color: var(--az-surface);
+		border-bottom: 1px solid var(--az-border);
+		box-shadow: var(--az-shadow-lift);
+		padding: 16px clamp(16px, 4vw, 32px) 24px;
+		max-height: calc(100vh - 80px);
+		overflow-y: auto;
+	}
+
+	.hey-azora-nav.is-open {
+		display: block;
+	}
+
+	.hey-azora-nav-list {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 4px;
+	}
+
+	.hey-azora-nav-list a {
+		width: 100%;
+		border-radius: 12px;
+		padding: 11px 14px;
+	}
+
+	.hey-azora-nav-list .sub-menu {
+		list-style: none;
+		margin: 4px 0 8px 16px;
+		padding: 0 0 0 12px;
+		border-left: 2px solid var(--az-border);
+	}
+}
+
+@media (max-width: 440px) {
+	.hey-azora-wordmark-divider,
+	.hey-azora-wordmark-sub {
+		display: none;
+	}
+}
+
+/* ==========================================================================
+   Front Page: Hero Product Showcase
+   ========================================================================== */
+
+.hey-azora-hero {
+	padding-block: clamp(30px, 5vw, 68px) clamp(24px, 4vw, 44px);
+}
+
+.hey-azora-hero-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+	gap: clamp(28px, 4.5vw, 56px);
+	align-items: center;
+}
+
+.hey-azora-hero-copy {
+	min-width: 0;
+}
+
+.hey-azora-hero-title {
+	margin: 0 0 20px;
+	color: var(--az-heading);
+	line-height: 1.06;
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-hero-brand-kicker {
+	display: block;
+	font-family: var(--az-font-sans);
+	font-size: clamp(0.95rem, 1.4vw, 1.12rem);
+	font-weight: 800;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--az-accent);
+	margin-bottom: 10px;
+}
+
+.hey-azora-hero-display {
+	display: block;
+	font-family: var(--az-font-serif);
+	font-size: clamp(2.55rem, 5.2vw, 4.35rem);
+	font-weight: 600;
+	letter-spacing: -0.015em;
+}
+
+.hey-azora-hero-intro {
+	margin: 0 0 28px;
+	font-size: clamp(1rem, 1.25vw, 1.12rem);
+	line-height: 1.75;
+	color: var(--az-body);
+	max-width: 58ch;
+}
+
+.hey-azora-hero-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-bottom: 28px;
+}
+
+.hey-azora-trust-strip {
+	display: grid;
+	grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+	gap: 12px;
+	max-width: 600px;
+}
+
+.hey-azora-trust-item {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 12px 15px;
+	border-radius: var(--az-radius-sm, 14px);
+	min-width: 0;
+}
+
+.hey-azora-trust-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 38px;
+	height: 38px;
+	border-radius: 12px;
+	background-color: var(--az-accent-soft);
+	color: var(--az-accent);
+	flex-shrink: 0;
+}
+
+.hey-azora-trust-label {
+	display: block;
+	font-size: 0.7rem;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--az-muted);
+}
+
+.hey-azora-trust-code {
+	display: block;
+	font-size: 0.8rem;
+	font-weight: 700;
+	color: var(--az-heading);
+	overflow-wrap: anywhere;
+}
+
+/* Right Product Stage */
+.hey-azora-hero-stage {
+	min-width: 0;
+}
+
+.hey-azora-stage-card {
+	padding: 14px;
+	overflow: hidden;
+}
+
+.hey-azora-stage-media {
+	position: relative;
+	aspect-ratio: 1 / 1;
+	border-radius: calc(var(--az-radius, 20px) - 6px);
+	overflow: hidden;
+	background-color: rgba(255, 197, 168, 0.25);
+}
+
+.hey-azora-stage-img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.hey-azora-stage-bar {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 10px;
+	padding: 16px 8px 4px;
+}
+
+.hey-azora-stage-spec {
+	min-width: 0;
+}
+
+.hey-azora-stage-spec span {
+	display: block;
+	font-size: 0.72rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: var(--az-muted);
+}
+
+.hey-azora-stage-spec strong {
+	display: block;
+	font-size: 0.92rem;
+	color: var(--az-heading);
+	margin-top: 2px;
+	overflow-wrap: anywhere;
+}
+
+/* Occasions Ribbon */
+.hey-azora-moments-bar {
+	margin-top: clamp(24px, 3.5vw, 40px);
+	padding: 14px 22px;
+	border-radius: 999px;
+}
+
+.hey-azora-moments-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: center;
+	gap: 10px 22px;
+}
+
+.hey-azora-moments-list li {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 0.86rem;
+	font-weight: 700;
+	color: var(--az-heading);
+}
+
+.hey-azora-moment-dot {
+	width: 6px;
+	height: 6px;
+	border-radius: 999px;
+	background-color: var(--az-accent);
+	flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+	.hey-azora-hero-grid {
+		grid-template-columns: 1fr;
+	}
+	.hey-azora-moments-bar {
+		border-radius: var(--az-radius);
+	}
+}
+
+@media (max-width: 560px) {
+	.hey-azora-trust-strip {
+		grid-template-columns: 1fr;
+	}
+	.hey-azora-stage-bar {
+		grid-template-columns: 1fr;
+		gap: 8px;
+	}
+}
+
+/* ==========================================================================
+   Front Page Sections: Why Azora, Ingredients, How to Use, Store, Care, Vibe
+   ========================================================================== */
+
+.hey-azora-section {
+	padding-block: clamp(32px, 5vw, 64px);
+	scroll-margin-top: 90px;
+}
+
+.hey-azora-section-head {
+	margin-bottom: clamp(22px, 3vw, 34px);
+	max-width: 68ch;
+}
+
+.hey-azora-section-head-center {
+	text-align: center;
+	margin-inline: auto;
+}
+
+.hey-azora-section-title {
+	margin: 0 0 12px;
+	font-family: var(--az-font-sans);
+	font-size: clamp(1.65rem, 3vw, 2.35rem);
+	font-weight: 800;
+	letter-spacing: -0.02em;
+	line-height: 1.18;
+	color: var(--az-heading);
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-section-lead {
+	margin: 0;
+	font-size: 1.02rem;
+	color: var(--az-muted);
+	line-height: 1.68;
+}
+
+/* Why Azora 4-Card Bento */
+.hey-azora-bento-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 18px;
+}
+
+.hey-azora-feature-card {
+	padding: 24px;
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hey-azora-feature-card:hover {
+	transform: translateY(-3px);
+	box-shadow: var(--az-shadow-lift);
+}
+
+.hey-azora-feature-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	margin-bottom: 18px;
+}
+
+.hey-azora-feature-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 46px;
+	height: 46px;
+	border-radius: 14px;
+	background-color: var(--az-accent-soft);
+	color: var(--az-accent);
+	flex-shrink: 0;
+}
+
+.hey-azora-feature-title {
+	margin: 0 0 8px;
+	font-size: 1.1rem;
+	font-weight: 800;
+	color: var(--az-heading);
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-feature-desc {
+	margin: 0;
+	font-size: 0.94rem;
+	color: var(--az-body);
+}
+
+@media (max-width: 1024px) {
+	.hey-azora-bento-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 600px) {
+	.hey-azora-bento-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* 4 Active Botanical Ingredients */
+.hey-azora-ingredients-shell {
+	padding: clamp(24px, 4vw, 44px);
+}
+
+.hey-azora-ingredients-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 16px;
+}
+
+.hey-azora-ingredient-card {
+	padding: 20px;
+	border-radius: var(--az-radius-sm, 14px);
+	background-color: var(--az-glass-bg-strong);
+	border: 1px solid var(--az-border);
+	min-width: 0;
+}
+
+.hey-azora-ingredient-num {
+	display: inline-block;
+	font-family: var(--az-font-serif);
+	font-size: 1.9rem;
+	font-weight: 600;
+	font-style: italic;
+	line-height: 1;
+	color: var(--az-accent);
+	margin-bottom: 10px;
+}
+
+.hey-azora-ingredient-name {
+	margin: 0 0 4px;
+	font-size: 1.06rem;
+	font-weight: 800;
+	color: var(--az-heading);
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-ingredient-role {
+	margin: 0 0 10px;
+	font-size: 0.78rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--az-muted);
+}
+
+.hey-azora-ingredient-desc {
+	margin: 0;
+	font-size: 0.92rem;
+	color: var(--az-body);
+}
+
+@media (max-width: 1024px) {
+	.hey-azora-ingredients-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 560px) {
+	.hey-azora-ingredients-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* How to Use 4-Step Ritual */
+.hey-azora-howto-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+	gap: clamp(24px, 4vw, 48px);
+	align-items: center;
+}
+
+.hey-azora-media-frame {
+	padding: 12px;
+	overflow: hidden;
+}
+
+.hey-azora-howto-img,
+.hey-azora-care-img {
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+	border-radius: calc(var(--az-radius, 20px) - 6px);
+}
+
+.hey-azora-steps-list {
+	list-style: none;
+	margin: 24px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 14px;
+}
+
+.hey-azora-step-card {
+	display: flex;
+	align-items: flex-start;
+	gap: 16px;
+	padding: 18px 20px;
+	min-width: 0;
+}
+
+.hey-azora-step-badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 6px 12px;
+	border-radius: 999px;
+	background-color: var(--az-accent);
+	color: var(--az-accent-fg);
+	font-size: 0.74rem;
+	font-weight: 800;
+	letter-spacing: 0.08em;
+	white-space: nowrap;
+	flex-shrink: 0;
+}
+
+.hey-azora-step-body {
+	min-width: 0;
+}
+
+.hey-azora-step-title {
+	margin: 0 0 4px;
+	font-size: 1.04rem;
+	font-weight: 800;
+	color: var(--az-heading);
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-step-desc {
+	margin: 0;
+	font-size: 0.93rem;
+	color: var(--az-body);
+}
+
+@media (max-width: 900px) {
+	.hey-azora-howto-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 440px) {
+	.hey-azora-step-card {
+		flex-direction: column;
+		gap: 10px;
+	}
+}
+
+/* Official Store Editions & Packs */
+.hey-azora-packs-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 20px;
+	margin-bottom: 20px;
+}
+
+.hey-azora-pack-card {
+	padding: clamp(22px, 3vw, 32px);
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.hey-azora-pack-featured {
+	border-color: var(--az-accent);
+	box-shadow: var(--az-shadow-lift);
+}
+
+.hey-azora-pack-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	margin-bottom: 14px;
+}
+
+.hey-azora-pack-head .hey-azora-pill-badge {
+	margin: 0;
+}
+
+.hey-azora-pack-vol {
+	font-size: 0.88rem;
+	font-weight: 800;
+	color: var(--az-accent);
+}
+
+.hey-azora-pack-title {
+	margin: 0 0 8px;
+	font-size: 1.38rem;
+	font-weight: 800;
+	color: var(--az-heading);
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-pack-desc {
+	margin: 0 0 20px;
+	color: var(--az-muted);
+	font-size: 0.96rem;
+}
+
+.hey-azora-pack-specs {
+	list-style: none;
+	margin: auto 0 0;
+	padding: 0;
+	display: grid;
+	gap: 10px;
+}
+
+.hey-azora-pack-specs li {
+	display: flex;
+	justify-content: space-between;
+	gap: 14px;
+	padding-top: 10px;
+	border-top: 1px solid var(--az-border);
+	font-size: 0.9rem;
+}
+
+.hey-azora-pack-specs span {
+	color: var(--az-muted);
+	flex-shrink: 0;
+}
+
+.hey-azora-pack-specs strong {
+	color: var(--az-heading);
+	text-align: right;
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-channels-box {
+	padding: clamp(20px, 3vw, 28px);
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 18px;
+}
+
+.hey-azora-channels-copy {
+	max-width: 52ch;
+	min-width: 0;
+}
+
+.hey-azora-channels-copy h3 {
+	margin: 0 0 4px;
+	font-size: 1.2rem;
+	font-weight: 800;
+	color: var(--az-heading);
+}
+
+.hey-azora-channels-copy p {
+	margin: 0;
+	font-size: 0.94rem;
+	color: var(--az-muted);
+}
+
+.hey-azora-channels-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+@media (max-width: 780px) {
+	.hey-azora-packs-grid {
+		grid-template-columns: 1fr;
+	}
+	.hey-azora-pack-specs li {
+		flex-direction: column;
+		gap: 2px;
+	}
+	.hey-azora-pack-specs strong {
+		text-align: left;
+	}
+}
+
+/* Official Store Care / Unboxing Guarantee */
+.hey-azora-care-shell {
+	display: grid;
+	grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+	gap: clamp(24px, 4vw, 44px);
+	align-items: center;
+	padding: clamp(20px, 3.5vw, 36px);
+}
+
+.hey-azora-care-list {
+	list-style: none;
+	margin: 22px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 16px;
+}
+
+.hey-azora-care-item {
+	display: flex;
+	align-items: flex-start;
+	gap: 14px;
+	min-width: 0;
+}
+
+.hey-azora-care-item h3 {
+	margin: 0 0 3px;
+	font-size: 1.02rem;
+	font-weight: 800;
+	color: var(--az-heading);
+}
+
+.hey-azora-care-item p {
+	margin: 0;
+	font-size: 0.92rem;
+	color: var(--az-body);
+}
+
+@media (max-width: 900px) {
+	.hey-azora-care-shell {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Signature Vibe Quote Banner */
+.hey-azora-vibe-banner {
+	padding: clamp(32px, 5vw, 56px) clamp(20px, 4vw, 48px);
+	text-align: center;
+}
+
+.hey-azora-vibe-lead {
+	margin: 0 0 12px;
+	font-size: 1.05rem;
+	font-weight: 700;
+	color: var(--az-muted);
+}
+
+.hey-azora-vibe-quote {
+	margin: 0 auto;
+	max-width: 28ch;
+	font-family: var(--az-font-serif);
+	font-size: clamp(1.85rem, 3.6vw, 2.85rem);
+	font-style: italic;
+	font-weight: 600;
+	line-height: 1.2;
+	color: var(--az-heading);
+	overflow-wrap: anywhere;
+}
+
+/* ==========================================================================
+   Blog, Archive, Single, Page & Sidebar Layout
+   ========================================================================== */
+
+.hey-azora-page-shell {
+	padding-block: clamp(24px, 4vw, 44px) clamp(40px, 6vw, 72px);
+}
+
+.hey-azora-content-layout {
+	display: grid;
+	gap: clamp(22px, 3vw, 34px);
+	align-items: start;
+}
+
+.hey-azora-content-layout.has-sidebar {
+	grid-template-columns: minmax(0, 1fr) 320px;
+}
+
+body.hey-azora-sidebar-left .hey-azora-content-layout.has-sidebar {
+	grid-template-columns: 320px minmax(0, 1fr);
+}
+
+body.hey-azora-sidebar-left .hey-azora-content-layout.has-sidebar .hey-azora-sidebar {
+	order: -1;
+}
+
+.hey-azora-content-layout.no-sidebar {
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.hey-azora-primary,
+.hey-azora-sidebar {
+	min-width: 0;
+	max-width: 100%;
+}
+
+@media (max-width: 960px) {
+	.hey-azora-content-layout.has-sidebar,
+	body.hey-azora-sidebar-left .hey-azora-content-layout.has-sidebar {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	body.hey-azora-sidebar-left .hey-azora-content-layout.has-sidebar .hey-azora-sidebar {
+		order: 0;
+	}
+}
+
+/* Breadcrumbs */
+.hey-azora-breadcrumbs {
+	margin-bottom: 18px;
+}
+
+.hey-azora-breadcrumb-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	font-size: 0.86rem;
+	color: var(--az-muted);
+}
+
+.hey-azora-breadcrumb-item {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-breadcrumb-item a {
+	color: var(--az-muted);
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.hey-azora-breadcrumb-item a:hover {
+	color: var(--az-accent);
+}
+
+.hey-azora-breadcrumb-sep {
+	display: inline-flex;
+	opacity: 0.6;
+}
+
+/* Archive Header */
+.hey-azora-archive-header {
+	padding: clamp(22px, 3vw, 34px);
+	margin-bottom: 26px;
+}
+
+.hey-azora-archive-title {
+	margin: 0;
+	font-size: clamp(1.7rem, 3vw, 2.35rem);
+	font-weight: 800;
+	line-height: 1.2;
+	color: var(--az-heading);
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-archive-desc {
+	margin-top: 10px;
+	color: var(--az-muted);
+}
+
+.hey-azora-header-search-wrap {
+	margin-top: 18px;
+}
+
+/* Post Cards Grid */
+.hey-azora-posts-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 20px;
+}
+
+.hey-azora-content-layout.no-sidebar .hey-azora-posts-grid {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 960px) {
+	.hey-azora-content-layout.no-sidebar .hey-azora-posts-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 640px) {
+	.hey-azora-posts-grid,
+	.hey-azora-content-layout.no-sidebar .hey-azora-posts-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.hey-azora-post-card {
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	min-width: 0;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hey-azora-post-card:hover {
+	transform: translateY(-2px);
+	box-shadow: var(--az-shadow-lift);
+}
+
+/* Required WordPress .sticky class */
+.sticky {
+	border-color: var(--az-accent);
+	box-shadow: var(--az-shadow-lift);
+}
+
+.hey-azora-sticky-badge {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 999px;
+	background-color: var(--az-accent);
+	color: var(--az-accent-fg);
+	font-size: 0.72rem;
+	font-weight: 800;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+}
+
+.hey-azora-card-media {
+	display: block;
+	aspect-ratio: 4 / 3;
+	overflow: hidden;
+	background-color: var(--az-accent-soft);
+}
+
+.hey-azora-card-img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.35s ease;
+}
+
+.hey-azora-post-card:hover .hey-azora-card-img {
+	transform: scale(1.03);
+}
+
+.hey-azora-card-body {
+	padding: 20px;
+	display: flex;
+	flex-direction: column;
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.hey-azora-card-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 10px;
+	margin-bottom: 10px;
+	font-size: 0.8rem;
+}
+
+.hey-azora-cat-pill {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 999px;
+	background-color: var(--az-accent-soft);
+	color: var(--az-accent);
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.hey-azora-card-date {
+	color: var(--az-muted);
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.hey-azora-card-date:hover {
+	color: var(--az-accent);
+}
+
+.hey-azora-card-title {
+	margin: 0 0 10px;
+	font-size: 1.18rem;
+	font-weight: 800;
+	line-height: 1.32;
+	overflow-wrap: anywhere;
+	word-wrap: break-word;
+}
+
+.hey-azora-card-title a {
+	color: var(--az-heading);
+	text-decoration: none;
+}
+
+.hey-azora-card-title a:hover {
+	color: var(--az-accent);
+}
+
+.hey-azora-card-excerpt {
+	color: var(--az-body);
+	font-size: 0.94rem;
+	margin-bottom: 16px;
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-card-excerpt p {
+	margin: 0;
+}
+
+.hey-azora-card-footer {
+	margin-top: auto;
+	padding-top: 12px;
+	border-top: 1px solid var(--az-border);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	font-size: 0.84rem;
+}
+
+.hey-azora-card-author {
+	color: var(--az-muted);
+	font-weight: 600;
+}
+
+.hey-azora-read-more {
+	font-weight: 700;
+	text-decoration: none;
+}
+
+/* Single Article & Page Typography + Required Classic WP Rules */
+.hey-azora-article {
+	padding: clamp(22px, 4vw, 44px);
+	min-width: 0;
+}
+
+.hey-azora-entry-header {
+	margin-bottom: 24px;
+}
+
+.hey-azora-entry-title {
+	margin: 0 0 16px;
+	font-size: clamp(1.8rem, 3.4vw, 2.7rem);
+	font-weight: 800;
+	line-height: 1.18;
+	letter-spacing: -0.02em;
+	color: var(--az-heading);
+	overflow-wrap: anywhere;
+	word-wrap: break-word;
+}
+
+.hey-azora-author-row {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.hey-azora-author-avatar img {
+	width: 40px;
+	height: 40px;
+	border-radius: 999px;
+	object-fit: cover;
+}
+
+.hey-azora-author-meta {
+	display: flex;
+	flex-direction: column;
+	font-size: 0.86rem;
+	line-height: 1.35;
+}
+
+.hey-azora-author-meta a {
+	color: var(--az-heading);
+	text-decoration: none;
+}
+
+.hey-azora-author-meta span {
+	color: var(--az-muted);
+}
+
+.hey-azora-entry-media {
+	margin: 0 0 28px;
+	border-radius: var(--az-radius-sm, 14px);
+	overflow: hidden;
+	aspect-ratio: 16 / 9;
+	background-color: var(--az-accent-soft);
+}
+
+.hey-azora-hero-thumb {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+/* Float containment & rich HTML kitchen-sink rules */
+.entry-content {
+	display: flow-root;
+	font-size: 1.03rem;
+	line-height: 1.78;
+	color: var(--az-body);
+	overflow-wrap: anywhere;
+	word-wrap: break-word;
+}
+
+.entry-content > :first-child {
+	margin-top: 0;
+}
+
+.entry-content > :last-child {
+	margin-bottom: 0;
+}
+
+.entry-content h1,
+.entry-content h2,
+.entry-content h3,
+.entry-content h4,
+.entry-content h5,
+.entry-content h6 {
+	color: var(--az-heading);
+	font-weight: 800;
+	line-height: 1.28;
+	margin: 1.7em 0 0.65em;
+	overflow-wrap: anywhere;
+}
+
+.entry-content p,
+.entry-content ul,
+.entry-content ol,
+.entry-content dl,
+.entry-content table,
+.entry-content blockquote,
+.entry-content pre,
+.entry-content address {
+	margin: 0 0 1.25em;
+}
+
+.entry-content ul,
+.entry-content ol {
+	padding-left: 1.45em;
+}
+
+.entry-content li + li {
+	margin-top: 0.35em;
+}
+
+.entry-content blockquote {
+	margin-inline: 0;
+	padding: 18px 22px;
+	border-left: 4px solid var(--az-accent);
+	background-color: var(--az-accent-soft);
+	border-radius: 0 var(--az-radius-sm) var(--az-radius-sm) 0;
+	color: var(--az-heading);
+}
+
+.entry-content blockquote cite {
+	display: block;
+	margin-top: 8px;
+	font-size: 0.88rem;
+	font-style: normal;
+	font-weight: 700;
+	color: var(--az-muted);
+}
+
+.entry-content table {
+	width: 100%;
+	border-collapse: collapse;
+	display: block;
+	overflow-x: auto;
+}
+
+.entry-content th,
+.entry-content td {
+	padding: 11px 14px;
+	border: 1px solid var(--az-border);
+	text-align: left;
+	vertical-align: top;
+}
+
+.entry-content th {
+	background-color: var(--az-accent-soft);
+	color: var(--az-heading);
+	font-weight: 700;
+}
+
+.entry-content dl dt {
+	font-weight: 800;
+	color: var(--az-heading);
+	margin-top: 0.8em;
+}
+
+.entry-content dl dd {
+	margin: 0.25em 0 0 1.2em;
+}
+
+.entry-content pre {
+	padding: 16px 18px;
+	border-radius: var(--az-radius-sm);
+	background-color: var(--az-input-bg);
+	border: 1px solid var(--az-border);
+	overflow-x: auto;
+	font-size: 0.9rem;
+	line-height: 1.55;
+}
+
+.entry-content code,
+.entry-content kbd {
+	font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+	font-size: 0.88em;
+	padding: 2px 6px;
+	border-radius: 6px;
+	background-color: var(--az-accent-soft);
+	color: var(--az-heading);
+}
+
+.entry-content pre code {
+	padding: 0;
+	background: none;
+}
+
+.entry-content kbd {
+	border: 1px solid var(--az-border-strong);
+	box-shadow: inset 0 -1px 0 var(--az-border-strong);
+}
+
+.entry-content abbr[title] {
+	text-decoration: underline dotted;
+	cursor: help;
+}
+
+.entry-content address {
+	font-style: italic;
+	padding-left: 14px;
+	border-left: 2px solid var(--az-border-strong);
+}
+
+/* Required WordPress Alignment & Caption Classes */
+.alignleft {
+	float: left;
+	margin: 0.4em 1.5em 1em 0;
+	max-width: 55%;
+}
+
+.alignright {
+	float: right;
+	margin: 0.4em 0 1em 1.5em;
+	max-width: 55%;
+}
+
+.aligncenter {
+	display: block;
+	margin: 1.4em auto;
+	clear: both;
+}
+
+.alignwide {
+	max-width: 100%;
+	margin-inline: auto;
+}
+
+.alignfull {
+	width: 100%;
+	max-width: 100%;
+}
+
+.wp-caption {
+	max-width: 100%;
+	margin-bottom: 1.4em;
+}
+
+.wp-caption img {
+	border-radius: var(--az-radius-sm);
+}
+
+.wp-caption-text,
+.gallery-caption,
+.entry-content figcaption {
+	margin-top: 8px;
+	font-size: 0.86rem;
+	color: var(--az-muted);
+	text-align: center;
+}
+
+@media (max-width: 600px) {
+	.alignleft,
+	.alignright {
+		float: none;
+		max-width: 100%;
+		margin: 1.2em auto;
+	}
+}
+
+/* Custom Block Styles (mirrored in assets/css/editor-style.css) */
+.is-style-hey-azora-peach-glass {
+	padding: clamp(20px, 3vw, 32px);
+	border-radius: var(--az-radius, 20px);
+	background-color: var(--az-glass-bg);
+	border: 1px solid var(--az-border);
+	box-shadow: var(--az-shadow-soft);
+}
+
+.is-style-hey-azora-vibe-quote {
+	border-left: none;
+	border-radius: var(--az-radius, 20px);
+	padding: clamp(22px, 3.5vw, 36px);
+	text-align: center;
+	font-family: var(--az-font-serif);
+	font-size: 1.55rem;
+	font-style: italic;
+}
+
+.is-style-hey-azora-pill .wp-block-button__link {
+	border-radius: 999px;
+	padding: 12px 26px;
+	font-weight: 700;
+}
+
+/* Multi-page Post Links & Tags */
+.hey-azora-page-links {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-top: 24px;
+	padding-top: 16px;
+	border-top: 1px solid var(--az-border);
+	font-weight: 700;
+}
+
+.hey-azora-page-links .post-page-numbers {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 34px;
+	height: 34px;
+	padding: 0 10px;
+	border-radius: 999px;
+	border: 1px solid var(--az-border);
+	text-decoration: none;
+}
+
+.hey-azora-page-links .post-page-numbers.current {
+	background-color: var(--az-accent);
+	border-color: var(--az-accent);
+	color: var(--az-accent-fg);
+}
+
+.hey-azora-entry-footer {
+	margin-top: 26px;
+	padding-top: 18px;
+	border-top: 1px solid var(--az-border);
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+}
+
+.hey-azora-tags-label {
+	font-size: 0.85rem;
+	font-weight: 800;
+	color: var(--az-muted);
+}
+
+.hey-azora-tags-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.hey-azora-tag-chip {
+	display: inline-block;
+	padding: 4px 12px;
+	border-radius: 999px;
+	background-color: var(--az-accent-soft);
+	color: var(--az-accent);
+	font-size: 0.84rem;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+/* Post Navigation & Pagination */
+.navigation.pagination,
+.navigation.post-navigation,
+.navigation.comments-pagination {
+	margin-top: 26px;
+}
+
+.nav-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: center;
+}
+
+.navigation.post-navigation .nav-links {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 14px;
+}
+
+.navigation.post-navigation a {
+	display: block;
+	padding: 16px 20px;
+	border-radius: var(--az-radius-sm);
+	background-color: var(--az-glass-bg);
+	border: 1px solid var(--az-border);
+	text-decoration: none;
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-nav-dir {
+	display: block;
+	font-size: 0.76rem;
+	font-weight: 800;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--az-muted);
+	margin-bottom: 4px;
+}
+
+.hey-azora-nav-title {
+	display: block;
+	font-size: 0.98rem;
+	font-weight: 700;
+	color: var(--az-heading);
+}
+
+.page-numbers {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 40px;
+	height: 40px;
+	padding: 0 14px;
+	border-radius: 999px;
+	background-color: var(--az-glass-bg);
+	border: 1px solid var(--az-border);
+	color: var(--az-heading);
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.page-numbers.current,
+.page-numbers:hover {
+	background-color: var(--az-accent);
+	border-color: var(--az-accent);
+	color: var(--az-accent-fg);
+}
+
+@media (max-width: 600px) {
+	.navigation.post-navigation .nav-links {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Comments & Required .bypostauthor */
+.hey-azora-comments {
+	margin-top: 28px;
+	padding: clamp(20px, 3.5vw, 34px);
+}
+
+.hey-azora-comments-title {
+	margin: 0 0 20px;
+	font-size: 1.35rem;
+	font-weight: 800;
+	color: var(--az-heading);
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-comment-list {
+	list-style: none;
+	margin: 0 0 26px;
+	padding: 0;
+	display: grid;
+	gap: 16px;
+}
+
+.hey-azora-comment-list .children {
+	list-style: none;
+	margin: 14px 0 0 22px;
+	padding: 0 0 0 14px;
+	border-left: 2px solid var(--az-border);
+	display: grid;
+	gap: 14px;
+}
+
+.hey-azora-comment-list .comment-body {
+	padding: 16px 18px;
+	border-radius: var(--az-radius-sm);
+	background-color: var(--az-input-bg);
+	border: 1px solid var(--az-border);
+	overflow-wrap: anywhere;
+}
+
+.bypostauthor > .comment-body {
+	border-color: var(--az-accent);
+	background-color: var(--az-accent-soft);
+}
+
+.comment-author {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-weight: 700;
+	color: var(--az-heading);
+}
+
+.comment-author img {
+	border-radius: 999px;
+}
+
+.comment-metadata {
+	font-size: 0.82rem;
+	color: var(--az-muted);
+	margin: 4px 0 10px;
+}
+
+.comment-form label {
+	display: block;
+	font-size: 0.88rem;
+	font-weight: 700;
+	color: var(--az-heading);
+	margin-bottom: 6px;
+}
+
+.comment-form input[type="text"],
+.comment-form input[type="email"],
+.comment-form input[type="url"],
+.comment-form textarea {
+	width: 100%;
+	padding: 12px 14px;
+	border-radius: var(--az-radius-sm, 12px);
+	border: 1.5px solid var(--az-border-strong);
+	background-color: var(--az-input-bg);
+	color: var(--az-heading);
+	font-family: var(--az-font-sans);
+	font-size: 0.96rem;
+}
+
+.comment-form input:focus,
+.comment-form textarea:focus {
+	outline: none;
+	border-color: var(--az-accent);
+	box-shadow: 0 0 0 3px var(--az-accent-soft);
+}
+
+/* Sidebar Widgets */
+.hey-azora-sidebar {
+	display: grid;
+	gap: 20px;
+}
+
+.hey-azora-widget {
+	padding: 22px;
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-widget-title {
+	margin: 0 0 14px;
+	font-size: 1.12rem;
+	font-weight: 800;
+	color: var(--az-heading);
+}
+
+.hey-azora-widget ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 8px;
+}
+
+.hey-azora-widget .wp-block-heading,
+.hey-azora-widget h2 {
+	margin: 0 0 12px;
+	font-size: 1.1rem;
+	font-weight: 800;
+	color: var(--az-heading);
+}
+
+.hey-azora-widget .wp-block-search__label {
+	display: block;
+	font-size: 0.86rem;
+	font-weight: 700;
+	color: var(--az-heading);
+	margin-bottom: 8px;
+}
+
+.hey-azora-widget .wp-block-search__inside-wrapper {
+	display: flex;
+	gap: 8px;
+	align-items: stretch;
+}
+
+.hey-azora-widget .wp-block-search__input {
+	flex: 1 1 auto;
+	min-width: 0;
+	padding: 9px 14px;
+	border-radius: 999px;
+	border: 1.5px solid var(--az-border-strong);
+	background-color: var(--az-input-bg);
+	color: var(--az-heading);
+	font-family: var(--az-font-sans);
+	font-size: 0.9rem;
+}
+
+.hey-azora-widget .wp-block-search__button {
+	flex-shrink: 0;
+	white-space: nowrap;
+	padding: 9px 16px;
+	border-radius: 999px;
+	border: none;
+	background-color: var(--az-accent);
+	color: var(--az-accent-fg);
+	font-family: var(--az-font-sans);
+	font-size: 0.86rem;
+	font-weight: 700;
+	cursor: pointer;
+	margin-left: 0;
+}
+
+.hey-azora-widget .wp-block-search__button:hover {
+	background-color: var(--az-accent-hover);
+}
+
+.hey-azora-sidebar-product-media {
+	aspect-ratio: 1 / 1;
+	border-radius: var(--az-radius-sm);
+	overflow: hidden;
+	margin-bottom: 14px;
+}
+
+.hey-azora-sidebar-img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.hey-azora-sidebar-desc {
+	margin: 0 0 12px;
+	font-size: 0.94rem;
+	color: var(--az-body);
+}
+
+.hey-azora-sidebar-meta {
+	display: grid;
+	gap: 6px;
+	margin-bottom: 16px;
+	font-size: 0.84rem;
+	font-weight: 700;
+	color: var(--az-heading);
+}
+
+.hey-azora-sidebar-meta span {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+/* More Stories Strip */
+.hey-azora-more-stories {
+	margin-top: 48px;
+	content-visibility: auto;
+	contain-intrinsic-size: 360px;
+}
+
+.hey-azora-stories-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 18px;
+}
+
+.hey-azora-story-card {
+	overflow: hidden;
+	min-width: 0;
+}
+
+.hey-azora-story-media {
+	display: block;
+	aspect-ratio: 4 / 3;
+	overflow: hidden;
+}
+
+.hey-azora-story-img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.hey-azora-story-body {
+	padding: 16px 18px;
+}
+
+.hey-azora-story-title {
+	margin: 6px 0 0;
+	font-size: 1.04rem;
+	font-weight: 800;
+	line-height: 1.32;
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-story-title a {
+	color: var(--az-heading);
+	text-decoration: none;
+}
+
+.hey-azora-story-title a:hover {
+	color: var(--az-accent);
+}
+
+@media (max-width: 780px) {
+	.hey-azora-stories-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Empty & 404 States */
+.hey-azora-empty-state,
+.hey-azora-404-card {
+	padding: clamp(28px, 5vw, 52px);
+	text-align: center;
+}
+
+.hey-azora-404-title {
+	margin: 0 0 12px;
+	font-family: var(--az-font-serif);
+	font-size: clamp(2rem, 4vw, 3rem);
+	color: var(--az-heading);
+}
+
+.hey-azora-404-search {
+	margin: 24px auto;
+	max-width: 540px;
+}
+
+/* ==========================================================================
+   Footer & Native Social Links Menu
+   ========================================================================== */
+
+.hey-azora-footer {
+	padding-block: 36px 28px;
+	content-visibility: auto;
+	contain-intrinsic-size: 260px;
+}
+
+.hey-azora-footer-card {
+	padding: clamp(24px, 4vw, 38px);
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 24px 32px;
+}
+
+.hey-azora-footer-brand {
+	min-width: 0;
+	flex: 1 1 300px;
+}
+
+.hey-azora-footer-tagline {
+	margin: 12px 0 14px;
+	font-size: 0.96rem;
+	color: var(--az-muted);
+}
+
+.hey-azora-footer-certs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.hey-azora-cert-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 12px;
+	border-radius: 999px;
+	background-color: var(--az-accent-soft);
+	color: var(--az-heading);
+	font-size: 0.8rem;
+	font-weight: 700;
+	overflow-wrap: anywhere;
+}
+
+/* Official Badan POM & Halal Indonesia Footer Emblem */
+.hey-azora-footer-emblem-col {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+	text-align: center;
+	flex: 0 1 auto;
+}
+
+.hey-azora-footer-emblem-box {
+	padding: 14px 22px;
+	border-radius: var(--az-radius-sm, 14px);
+	background-color: rgba(255, 255, 255, 0.92);
+	border: 1px solid var(--az-border);
+	box-shadow: 0 8px 22px rgba(58, 20, 18, 0.06);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.hey-azora-footer-emblem-img {
+	width: clamp(168px, 18vw, 224px);
+	height: auto;
+	display: block;
+}
+
+.hey-azora-footer-emblem-caption {
+	font-size: 0.75rem;
+	font-weight: 700;
+	color: var(--az-muted);
+	max-width: 28ch;
+	line-height: 1.35;
+}
+
+.hey-azora-footer-nav-col {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 14px;
+}
+
+.hey-azora-footer-menu {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 20px;
+}
+
+.hey-azora-footer-menu a {
+	color: var(--az-heading);
+	font-size: 0.92rem;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.hey-azora-footer-menu a:hover {
+	color: var(--az-accent);
+}
+
+.hey-azora-social-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.hey-azora-social-orb a {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border-radius: 999px;
+	background-color: var(--az-glass-bg-strong);
+	border: 1px solid var(--az-border);
+	color: var(--az-heading);
+	text-decoration: none;
+}
+
+.hey-azora-social-orb a:hover {
+	background-color: var(--az-accent);
+	border-color: var(--az-accent);
+	color: var(--az-accent-fg);
+}
+
+.hey-azora-footer-bottom {
+	margin-top: 18px;
+	padding-inline: 8px;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 10px;
+	font-size: 0.84rem;
+	color: var(--az-muted);
+}
+
+.hey-azora-footer-bottom p {
+	margin: 0;
+}
+
+@media (max-width: 720px) {
+	.hey-azora-footer-nav-col {
+		align-items: flex-start;
+	}
+	.hey-azora-footer-emblem-col {
+		align-items: flex-start;
+		text-align: left;
+	}
+}
+
+/* ==========================================================================
+   Interactive Azora Product Gallery & Pack Switcher (#order)
+   ========================================================================== */
+
+.hey-azora-product-showcase {
+	display: grid;
+	grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+	gap: clamp(24px, 4vw, 44px);
+	padding: clamp(20px, 3.5vw, 38px);
+	margin-bottom: 24px;
+	align-items: start;
+}
+
+.hey-azora-product-gallery,
+.hey-azora-product-details {
+	min-width: 0;
+}
+
+.hey-azora-gallery-stage {
+	margin: 0 0 12px;
+	border-radius: calc(var(--az-radius, 20px) - 6px);
+	overflow: hidden;
+	background-color: rgba(255, 197, 168, 0.22);
+	border: 1px solid var(--az-border);
+}
+
+.hey-azora-gallery-main-img {
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+	display: block;
+}
+
+.hey-azora-gallery-caption {
+	padding: 10px 14px;
+	font-size: 0.82rem;
+	font-weight: 600;
+	color: var(--az-muted);
+	background-color: var(--az-glass-bg-strong);
+	border-top: 1px solid var(--az-border);
+}
+
+.hey-azora-gallery-thumbs {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 10px;
+}
+
+.hey-azora-gallery-thumb {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 6px;
+	padding: 6px;
+	border-radius: var(--az-radius-sm, 12px);
+	border: 2px solid var(--az-border);
+	background-color: var(--az-glass-bg-strong);
+	color: var(--az-heading);
+	cursor: pointer;
+	font-family: var(--az-font-sans);
+	font-size: 0.75rem;
+	font-weight: 700;
+	transition: border-color 0.16s ease, transform 0.16s ease, background-color 0.16s ease;
+}
+
+.hey-azora-gallery-thumb:hover {
+	border-color: var(--az-accent);
+	transform: translateY(-1px);
+}
+
+.hey-azora-gallery-thumb.is-active {
+	border-color: var(--az-accent);
+	background-color: var(--az-accent-soft);
+	color: var(--az-accent);
+}
+
+.hey-azora-gallery-thumb img {
+	width: 100%;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+	border-radius: 8px;
+}
+
+.hey-azora-product-badges {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.hey-azora-product-badges .hey-azora-pill-badge {
+	margin: 0;
+}
+
+.hey-azora-product-name {
+	margin: 0 0 8px;
+	font-family: var(--az-font-serif);
+	font-size: clamp(1.75rem, 3vw, 2.35rem);
+	font-weight: 600;
+	line-height: 1.15;
+	color: var(--az-heading);
+	overflow-wrap: anywhere;
+}
+
+.hey-azora-product-tagline {
+	margin: 0 0 20px;
+	font-size: 1rem;
+	font-weight: 600;
+	color: var(--az-muted);
+}
+
+.hey-azora-variant-picker {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 12px;
+	margin-bottom: 14px;
+}
+
+.hey-azora-variant-option {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 4px;
+	padding: 14px 16px;
+	border-radius: var(--az-radius-sm, 14px);
+	border: 2px solid var(--az-border-strong);
+	background-color: var(--az-glass-bg-strong);
+	color: var(--az-heading);
+	text-align: left;
+	cursor: pointer;
+	font-family: var(--az-font-sans);
+	transition: border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.hey-azora-variant-option:hover {
+	border-color: var(--az-accent);
+}
+
+.hey-azora-variant-option.is-selected {
+	border-color: var(--az-accent);
+	background-color: var(--az-accent-soft);
+	box-shadow: 0 8px 20px rgba(var(--az-accent-rgb, 189, 64, 20), 0.14);
+}
+
+.hey-azora-variant-pill {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background-color: var(--az-accent);
+	color: var(--az-accent-fg);
+	font-size: 0.68rem;
+	font-weight: 800;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	margin-bottom: 2px;
+}
+
+.hey-azora-variant-label {
+	font-size: 0.94rem;
+	font-weight: 800;
+	color: var(--az-heading);
+}
+
+.hey-azora-variant-sub {
+	font-size: 0.82rem;
+	font-weight: 700;
+	color: var(--az-accent);
+}
+
+.hey-azora-pack-live-note {
+	margin: 0 0 18px;
+	font-size: 0.94rem;
+	color: var(--az-body);
+}
+
+.hey-azora-product-spec-list {
+	margin-bottom: 22px;
+}
+
+.hey-azora-product-cta-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+
+.hey-azora-pack-card {
+	padding: 16px;
+	gap: 18px;
+}
+
+.hey-azora-pack-media {
+	aspect-ratio: 4 / 3;
+	border-radius: calc(var(--az-radius, 20px) - 8px);
+	overflow: hidden;
+	background-color: rgba(255, 197, 168, 0.22);
+}
+
+.hey-azora-pack-img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.hey-azora-pack-content {
+	display: flex;
+	flex-direction: column;
+	flex: 1 1 auto;
+	padding: 4px 8px 8px;
+}
+
+@media (max-width: 900px) {
+	.hey-azora-product-showcase {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 520px) {
+	.hey-azora-variant-picker {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* ==========================================================================
+   WooCommerce Compatibility Polishing
+   ========================================================================== */
+
+.woocommerce a.button.alt,
+.woocommerce button.button.alt,
+.woocommerce input.button.alt {
+	background-color: var(--az-accent) !important;
+	color: var(--az-accent-fg) !important;
+	border-radius: 999px !important;
+	font-family: var(--az-font-sans);
+	font-weight: 700;
+}
+
+.woocommerce a.button.alt:hover,
+.woocommerce button.button.alt:hover,
+.woocommerce input.button.alt:hover {
+	background-color: var(--az-accent-hover) !important;
+}
+
+.woocommerce ul.products li.product {
+	background-color: var(--az-glass-bg);
+	border: 1px solid var(--az-border);
+	border-radius: var(--az-radius);
+	padding: 16px;
+}

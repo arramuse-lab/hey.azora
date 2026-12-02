@@ -1,0 +1,19 @@
+/*
+Theme Name: Hey Azora
+Theme URI: https://github.com/arramuse-lab/hey.azora
+Author: Arramuse Lab
+Author URI: https://github.com/arramuse-lab
+Description: A fast, WordPress.org-compliant product showcase and editorial classic WordPress theme crafted for Azora Mouth Spray (Peach Pop, 10 mL). Features frosted Peach Glass design presets, native WordPress Custom Logo support, customizable product & bundling sections, BPOM/HALAL certification badges, WooCommerce compatibility, Core Web Vitals optimization with locally bundled SIL OFL variable fonts, and WCAG AA accessibility.
+Requires at least: 6.4
+Tested up to: 6.8
+Requires PHP: 7.4
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: hey-azora
+Tags: e-commerce, blog, one-column, two-columns, left-sidebar, right-sidebar, grid-layout, block-patterns, block-styles, custom-background, custom-colors, custom-header, custom-logo, custom-menu, editor-style, featured-images, sticky-post, theme-options, threaded-comments, translation-ready
+*/
+
+/*
+ * Front-end styles are loaded from assets/css/theme.css and versioned via HEY_AZORA_VERSION.
+ */

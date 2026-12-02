@@ -1,0 +1,256 @@
+/*
+ * Azora Theme — Scoped WP Dashboard Settings Styles
+ * Loaded strictly on Appearance -> Azora Settings.
+ */
+
+.hey-azora-admin-wrap {
+	max-width: 1120px;
+	margin-top: 20px;
+}
+
+.hey-azora-admin-header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	padding: 24px 28px;
+	margin-bottom: 22px;
+	border-radius: 16px;
+	background: linear-gradient(135deg, #fff1e8 0%, #ffe0cf 100%);
+	border: 1px solid rgba(189, 64, 20, 0.18);
+}
+
+.hey-azora-admin-header h1 {
+	margin: 0 0 6px;
+	color: #3a1412;
+	font-weight: 700;
+}
+
+.hey-azora-admin-subtitle {
+	margin: 0;
+	color: #6b3b34;
+	max-width: 56ch;
+}
+
+.hey-azora-admin-logo-status {
+	padding: 14px 18px;
+	border-radius: 12px;
+	background: rgba(255, 255, 255, 0.82);
+	border: 1px solid rgba(58, 20, 18, 0.12);
+	max-width: 340px;
+}
+
+.hey-azora-admin-logo-badge {
+	display: inline-block;
+	padding: 3px 10px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	background: rgba(189, 64, 20, 0.12);
+	color: #bd4014;
+	margin-bottom: 6px;
+}
+
+.hey-azora-admin-logo-status.is-ready .hey-azora-admin-logo-badge {
+	background: rgba(19, 117, 82, 0.12);
+	color: #137552;
+}
+
+.hey-azora-admin-logo-status p {
+	margin: 0 0 10px;
+	font-size: 12.5px;
+	color: #4e2521;
+}
+
+.hey-azora-admin-card {
+	background: #ffffff;
+	border: 1px solid #e2d5ce;
+	border-radius: 14px;
+	padding: 24px 26px;
+	margin-bottom: 20px;
+	box-shadow: 0 4px 16px rgba(58, 20, 18, 0.04);
+}
+
+.hey-azora-admin-card h2 {
+	margin-top: 0;
+	color: #3a1412;
+}
+
+.hey-azora-preset-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+	gap: 14px;
+	margin: 16px 0 24px;
+}
+
+.hey-azora-preset-tile {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	padding: 16px;
+	border-radius: 12px;
+	border: 2px solid #e5d8d1;
+	background: #fffcfa;
+	cursor: pointer;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.hey-azora-preset-tile:hover {
+	border-color: #bd4014;
+}
+
+.hey-azora-preset-tile.is-active {
+	border-color: #bd4014;
+	background: #fff5ef;
+	box-shadow: 0 0 0 2px rgba(189, 64, 20, 0.15);
+}
+
+/* Keyboard-accessible focus indicator on preset tiles */
+.hey-azora-preset-tile:focus-within {
+	outline: 2.5px solid #bd4014;
+	outline-offset: 2px;
+}
+
+.hey-azora-preset-radio {
+	position: absolute;
+	opacity: 0;
+	width: 1px;
+	height: 1px;
+	pointer-events: none;
+}
+
+.hey-azora-preset-swatches {
+	display: flex;
+	gap: 6px;
+}
+
+.hey-azora-preset-swatches span {
+	width: 22px;
+	height: 22px;
+	border-radius: 999px;
+	border: 1px solid rgba(0, 0, 0, 0.14);
+}
+
+.hey-azora-preset-name {
+	font-size: 14px;
+	color: #3a1412;
+}
+
+.hey-azora-preset-desc {
+	font-size: 12px;
+	color: #6b4842;
+	line-height: 1.45;
+}
+
+.hey-azora-field-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px 22px;
+	margin-top: 14px;
+}
+
+.hey-azora-field-full {
+	grid-column: 1 / -1;
+}
+
+.hey-azora-field label {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-weight: 600;
+	margin-bottom: 6px;
+	color: #3a1412;
+}
+
+.hey-azora-field input[type="text"],
+.hey-azora-field input[type="url"],
+.hey-azora-field select,
+.hey-azora-field textarea {
+	width: 100%;
+	max-width: 100%;
+}
+
+.hey-azora-field input[type="range"] {
+	width: 100%;
+}
+
+.hey-azora-field output {
+	font-weight: 700;
+	color: #bd4014;
+}
+
+.hey-azora-field-checkboxes {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	justify-content: center;
+}
+
+.hey-azora-field-checkboxes label {
+	justify-content: flex-start;
+	gap: 8px;
+	margin-bottom: 0;
+	font-weight: 500;
+}
+
+.hey-azora-color-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+	gap: 14px;
+	margin-top: 12px;
+}
+
+.hey-azora-color-item label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 6px;
+	color: #3a1412;
+}
+
+.hey-azora-media-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 18px;
+	margin-top: 14px;
+}
+
+.hey-azora-media-card {
+	border: 1px solid #e5d8d1;
+	border-radius: 12px;
+	padding: 14px;
+	background: #fffcfa;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.hey-azora-media-preview {
+	aspect-ratio: 1 / 1;
+	border-radius: 8px;
+	overflow: hidden;
+	background: #fff1e8;
+}
+
+.hey-azora-media-preview img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.hey-azora-media-actions {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+@media (max-width: 782px) {
+	.hey-azora-field-grid {
+		grid-template-columns: 1fr;
+	}
+}
