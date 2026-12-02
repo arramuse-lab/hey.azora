@@ -1,0 +1,152 @@
+/*
+ * Hey Azora — Interactive GitHub Pages Live Customizer Bar Styles
+ */
+
+.az-preview-bar {
+	position: sticky;
+	top: 0;
+	z-index: 80;
+	background: rgba(28, 14, 15, 0.88);
+	-webkit-backdrop-filter: blur(18px) saturate(160%);
+	backdrop-filter: blur(18px) saturate(160%);
+	border-bottom: 1px solid rgba(255, 224, 210, 0.16);
+	color: #fff6f0;
+	font-family: var(--az-font-sans, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif);
+	font-size: 0.78rem;
+}
+
+.az-preview-bar-inner {
+	max-width: 1200px;
+	margin-inline: auto;
+	padding: 9px clamp(14px, 3vw, 28px);
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px 14px;
+}
+
+.az-preview-group {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+}
+
+.az-preview-label {
+	font-size: 0.72rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: #f3c4b0;
+	margin-right: 4px;
+}
+
+.az-preview-pill {
+	padding: 5px 11px;
+	border-radius: 999px;
+	border: 1px solid rgba(255, 228, 216, 0.22);
+	background: rgba(255, 255, 255, 0.08);
+	color: #fff5ef;
+	font-family: inherit;
+	font-size: 0.75rem;
+	font-weight: 700;
+	cursor: pointer;
+	transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.az-preview-pill:hover {
+	border-color: #ff9a6c;
+	background: rgba(255, 154, 108, 0.18);
+}
+
+.az-preview-pill.is-active {
+	background: #ff8a5b;
+	border-color: #ff8a5b;
+	color: #1c0e0f;
+}
+
+.az-preview-controls-toggle {
+	padding: 5px 11px;
+	border-radius: 999px;
+	border: 1px solid rgba(255, 228, 216, 0.28);
+	background: transparent;
+	color: #fff5ef;
+	font-family: inherit;
+	font-size: 0.75rem;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.az-preview-dl {
+	padding: 5px 12px;
+	border-radius: 999px;
+	background: #bd4014;
+	color: #ffffff;
+	font-weight: 700;
+	text-decoration: none;
+	font-size: 0.75rem;
+}
+
+.az-preview-dl:hover {
+	background: #d94d1c;
+	color: #ffffff;
+}
+
+.az-preview-drawer {
+	border-top: 1px solid rgba(255, 224, 210, 0.14);
+	background: rgba(22, 10, 12, 0.94);
+}
+
+.az-preview-drawer-inner {
+	max-width: 1200px;
+	margin-inline: auto;
+	padding: 12px clamp(14px, 3vw, 28px);
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px 22px;
+}
+
+.az-preview-control {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	color: #f5ddd2;
+	font-weight: 600;
+}
+
+.az-preview-control input[type="range"] {
+	width: 96px;
+	accent-color: #ff8a5b;
+}
+
+.az-preview-control input[type="color"] {
+	width: 28px;
+	height: 24px;
+	border: 1px solid rgba(255, 255, 255, 0.35);
+	border-radius: 6px;
+	background: transparent;
+	padding: 0;
+	cursor: pointer;
+}
+
+.az-preview-control output {
+	font-variant-numeric: tabular-nums;
+	color: #ff9f76;
+	min-width: 34px;
+}
+
+/* Offset sticky site header slightly below preview bar */
+.hey-azora-header {
+	top: 47px;
+}
+
+@media (max-width: 900px) {
+	.hey-azora-header {
+		top: 0;
+	}
+	.az-preview-bar {
+		position: relative;
+	}
+}
